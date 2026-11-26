@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Larkspur Showroom Hours</title><link rel="stylesheet" href="style.css">
+<style>
+#cookie{position:fixed;bottom:0;left:0;right:0;background:#333;color:#fff;padding:1.5em;z-index:10}
+#overlay{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:20;display:flex;align-items:center;justify-content:center}
+#modal{background:#fff;padding:2em;border-radius:8px;max-width:24em}
+#content{filter:blur(6px)}
+</style></head><body>
+<div id="content">
+<h1>Larkspur Showroom</h1>
+<div class="card"><p>Saturday opening time: <strong>07:45</strong>. Closing time: <strong>15:30</strong>.</p></div>
+</div>
+<div id="cookie">We use cookies to improve your visit.
+ <button id="accept" onclick="document.getElementById('cookie').remove();unblur()">Accept all</button>
+ <button onclick="document.getElementById('cookie').remove();unblur()">Reject</button></div>
+<div id="overlay"><div id="modal"><h2>Join our newsletter!</h2><p>Get 10% off your first order.</p>
+<input placeholder="email"> <button>Subscribe</button>
+<p><button id="close" onclick="document.getElementById('overlay').remove();unblur()">No thanks, close</button></p></div></div>
+<script>
+function unblur(){ if(!document.getElementById('cookie') && !document.getElementById('overlay')) document.getElementById('content').style.filter='none'; }
+</script></body></html>

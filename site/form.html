@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Larkspur Rental Request</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Gear rental request</h1>
+<form id="f" class="card" onsubmit="return go()">
+<p><label>Full name <input name="name" required></label></p>
+<p><label>Item <select name="item"><option value="">--choose--</option><option>Tent</option><option>Sleeping bag</option><option>Bear canister</option></select></label></p>
+<p><label>Nights <input name="nights" type="number" min="2" max="14"></label></p>
+<p>Pickup day: <label><input type="radio" name="day" value="Friday">Friday</label> <label><input type="radio" name="day" value="Saturday">Saturday</label></p>
+<p><label><input type="checkbox" name="deposit"> I agree to the $150 refundable deposit</label></p>
+<button>Submit request</button></form>
+<div id="done" class="card" style="display:none"></div>
+<script>
+function go(){
+  var f=document.getElementById('f'), d=new FormData(f);
+  var errs=[]; if(!d.get('item'))errs.push('choose an item'); if(!d.get('day'))errs.push('choose a pickup day');
+  if(!d.get('deposit'))errs.push('accept the deposit'); var n=+d.get('nights'); if(!(n>=2&&n<=14))errs.push('nights must be 2-14');
+  var out=document.getElementById('done'); out.style.display='block';
+  if(errs.length){out.textContent='Please fix: '+errs.join(', ');return false;}
+  var s=(d.get('name')+'|'+d.get('item')+'|'+n+'|'+d.get('day')).toUpperCase(), h=0;
+  for(var i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))%100000;}
+  out.innerHTML='Request received. Confirmation code: <strong>RQ-'+String(h).padStart(5,'0')+'</strong>';
+  f.style.display='none'; return false;
+}
+</script></body></html>
