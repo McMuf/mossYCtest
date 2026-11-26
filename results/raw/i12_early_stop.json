@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "run": 0,
+      "started_utc": "2026-11-26T19:33:25Z",
+      "request_id": "05b02b801afa4eb0ae31d2664e0965d8",
+      "chars_received": 41,
+      "stopped_early": true,
+      "ttft_ms": 193.05066601373255,
+      "closed_after_ms": 233.0145000014454
+    },
+    {
+      "run": 1,
+      "started_utc": "2026-11-26T19:33:27Z",
+      "request_id": "57552b36ae9f4bde832cbc84226da3b3",
+      "chars_received": 40,
+      "stopped_early": true,
+      "ttft_ms": 201.88166701700538,
+      "closed_after_ms": 230.11225002119318
+    },
+    {
+      "run": 2,
+      "started_utc": "2026-11-26T19:33:28Z",
+      "request_id": "d48e6a6a80b04d2abbe5c61be142d0e2",
+      "chars_received": 40,
+      "stopped_early": true,
+      "ttft_ms": 158.61749998293817,
+      "closed_after_ms": 242.69516696222126
+    }
+  ],
+  "todo": "Check the portal Usage page for these request ids / times: were ~10 or ~800 output tokens billed per request? Upper-bound cost was booked in the ledger."
+}

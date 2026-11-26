@@ -1,0 +1,50 @@
+{
+  "moss-fast": {
+    "model_echo": "moss-fast",
+    "limits_on_create": {
+      "max_cost_usd": 0.05,
+      "max_runtime_seconds": 1200
+    },
+    "limits_on_get": {
+      "max_cost_usd": 0.05,
+      "max_runtime_seconds": 1200
+    },
+    "effort": "medium"
+  },
+  "moss-balanced": {
+    "model_echo": "moss-balanced",
+    "limits_on_create": {
+      "max_cost_usd": 0.05,
+      "max_runtime_seconds": 1800
+    },
+    "limits_on_get": {
+      "max_cost_usd": 0.05,
+      "max_runtime_seconds": 1800
+    },
+    "effort": "medium"
+  },
+  "moss-advanced": {
+    "model_echo": "moss-advanced",
+    "limits_on_create": {
+      "max_cost_usd": 0.05,
+      "max_runtime_seconds": 3600
+    },
+    "limits_on_get": {
+      "max_cost_usd": 0.05,
+      "max_runtime_seconds": 3600
+    },
+    "effort": "medium"
+  },
+  "(no model)": {
+    "model_echo": "moss-balanced",
+    "limits_on_create": {
+      "max_cost_usd": 0.05,
+      "max_runtime_seconds": 1800
+    },
+    "limits_on_get": {
+      "max_cost_usd": 0.05,
+      "max_runtime_seconds": 1800
+    },
+    "effort": "medium"
+  }
+}

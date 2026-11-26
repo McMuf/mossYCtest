@@ -1,0 +1,34 @@
+{
+  "live_view": {
+    "create_http": 202,
+    "create_error": null,
+    "status": "completed",
+    "environment_echo": {
+      "type": "browser",
+      "start_url": "https://en.wikipedia.org/wiki/Bemidji,_Minnesota"
+    },
+    "live_url_at_end": false,
+    "trace_available": true,
+    "video_available": false
+  },
+  "webhook as string": {
+    "create_http": 400,
+    "error": {
+      "message": "Unknown field webhook",
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "request_id": "720f1168ae784d86ab6e91892f30310c"
+    },
+    "webhook_echo": null
+  },
+  "webhook as object": {
+    "create_http": 400,
+    "error": {
+      "message": "Unknown field webhook",
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "request_id": "57ee03dc99654ebaa62a265d9d5bdfbc"
+    },
+    "webhook_echo": null
+  }
+}

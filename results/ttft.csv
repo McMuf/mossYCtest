@@ -1,0 +1,6 @@
+config,n,median_ms,p95_ms,min_ms,max_ms,median_total_ms
+fastlane_no_index,30,189.2,554.4,93.7,622.0,407.9
+fastlane_with_index,30,173.1,290.2,143.3,1020.5,266.6
+haiku_5.5_moss_key,10,804.1,1175.6,476.4,1251.5,1372.1
+gpt-6-luna_max400,10,1280.2,1703.7,889.4,1706.5,1522.5
+gpt-6-luna_effort_low,10,673.4,1623.3,547.3,1757.9,806.7

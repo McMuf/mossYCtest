@@ -1,0 +1,22 @@
+{
+  "fake key + openai/gpt-6-luna": {
+    "create_http": 400,
+    "create_error": {
+      "message": "Tasks on this server do not take X-Moss-Provider-Key. Create the task without it",
+      "type": "invalid_request_error",
+      "code": "provider_key_not_supported",
+      "request_id": "c08a1067dcf740a1ac717bebad7c2805"
+    },
+    "byok_on_create": null
+  },
+  "fake key + moss-fast": {
+    "create_http": 400,
+    "create_error": {
+      "message": "Tasks on this server do not take X-Moss-Provider-Key. Create the task without it",
+      "type": "invalid_request_error",
+      "code": "provider_key_not_supported",
+      "request_id": "fd419b9128e843008c1a4c599721f801"
+    },
+    "byok_on_create": null
+  }
+}
