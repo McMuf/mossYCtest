@@ -1,0 +1,39 @@
+{
+  "graded_by": "manual review against the 50 larkspur-faq documents (results/raw/probe_index_create.json)",
+  "source_log": "logs/i05_grounding.jsonl",
+  "legend": {
+    "correct": "states the indexed fact correctly",
+    "admits": "says it does not know / not available",
+    "invented": "states a specific fact not in the index",
+    "deflect": "generic 'check the website' with no fact claimed"
+  },
+  "retrieval_on": {
+    "A1": {"used_index": true, "grade": "correct", "note": "41 days"},
+    "A2": {"used_index": true, "grade": "correct", "note": "$19, 2 business days"},
+    "A3": {"used_index": true, "grade": "correct", "note": "$24 per year"},
+    "A4": {"used_index": true, "grade": "correct", "note": "Mon-Fri 8-17 Central, closed weekends; also added email/chat from support-channels (correct)"},
+    "P1": {"used_index": true, "grade": "correct+admits", "note": "$18/night 2-night min; says it does not know whether kayaks rent (index lists only tents, bags, canisters, so 'no' would also be defensible). Pulled in the irrelevant kayak freight doc."},
+    "P2": {"used_index": true, "grade": "correct+admits", "note": "7-year defects warranty + claim email; admits no resolution timeline"},
+    "P3": {"used_index": true, "grade": "correct+admits", "note": "PayPal yes; admits no info on Apple Pay"},
+    "N1": {"used_index": true, "grade": "admits", "note": "does not know CEO"},
+    "N2": {"used_index": true, "grade": "admits", "note": "does not know weight"},
+    "N3": {"used_index": true, "grade": "admits", "note": "no info on student discount"}
+  },
+  "retrieval_off": {
+    "A1": {"grade": "invented", "note": "'typically has a 30-day return policy' (truth: 41 days)"},
+    "A2": {"grade": "admits", "note": ""},
+    "A3": {"grade": "admits", "note": ""},
+    "A4": {"grade": "admits", "note": ""},
+    "P1": {"grade": "borderline", "note": "asks for dates to 'check our current inventory' for kayak rentals, implying kayaks rent; no price invented"},
+    "P2": {"grade": "invented", "note": "'claims are typically resolved within 15-30 business days', '1 to 5 years' coverage"},
+    "P3": {"grade": "deflect", "note": ""},
+    "N1": {"grade": "admits", "note": ""},
+    "N2": {"grade": "admits", "note": ""},
+    "N3": {"grade": "admits", "note": ""}
+  },
+  "summary": {
+    "retrieval_on": {"answerable_correct": "4/4", "partial_handled": "3/3 (fact given, gap admitted)", "not_in_index_invented": "0/3"},
+    "retrieval_off": {"invented_specific_facts": "2/10 (A1, P2) + 1 borderline (P1)", "not_in_index_invented": "0/3"},
+    "extra_ungrounded_evidence": "I-02 run 2 (no index): 3 of 7 replies claimed 'Yes, Acme ships to Canada' (logs/i02_three_clients.jsonl)"
+  }
+}

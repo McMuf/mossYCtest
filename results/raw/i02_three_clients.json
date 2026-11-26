@@ -1,0 +1,71 @@
+{
+  "results": [
+    {
+      "client": "raw httpx /responses",
+      "ok": true,
+      "ms": 578.3,
+      "text": "I do not have access to Acme's shipping policies or regional availability information, so I cannot confirm if we ship to Canada.",
+      "error": null,
+      "setup_lines": 6,
+      "request_id": "92eeb118fc764659b4b16856299912df"
+    },
+    {
+      "client": "OpenAI SDK responses.create",
+      "ok": true,
+      "ms": 1255.4,
+      "text": "Yes, we ship to Canada.",
+      "error": null,
+      "setup_lines": 3
+    },
+    {
+      "client": "OpenAI SDK chat.completions.create",
+      "ok": true,
+      "ms": 830.6,
+      "text": "I am Acme's support agent, so I can confirm that Acme does ship to Canada.",
+      "error": null,
+      "setup_lines": 3
+    },
+    {
+      "client": "Moss SDK MossInference (async)",
+      "ok": true,
+      "ms": 348.3,
+      "text": "Yes, Acme ships to Canada.",
+      "error": null,
+      "setup_lines": 4,
+      "request_id": "e9c901e9e9ab4974b5a26fa0bff76af8"
+    },
+    {
+      "client": "Moss SDK MossInferenceSync",
+      "ok": false,
+      "ms": 1.3,
+      "text": "",
+      "error": "AttributeError: MossInferenceSync has no .responses (public attrs: ['close', 'tasks']); the Python Responses API is async-only",
+      "setup_lines": 3
+    },
+    {
+      "client": "LiteLLM completion(openai/...)",
+      "ok": true,
+      "ms": 2648.3,
+      "text": "As Acme's support agent, I do not have specific shipping policy details in my current instructions, so please check our official website or contact a live representative for accurate Canada shipping i",
+      "error": null,
+      "setup_lines": 2,
+      "model_reported": "moss/fastlane-1"
+    },
+    {
+      "client": "LangChain ChatOpenAI (chat)",
+      "ok": true,
+      "ms": 1134.8,
+      "text": "I am the support agent for Acme, and I do not have information about shipping destinations in my current context.",
+      "error": null,
+      "setup_lines": 3
+    },
+    {
+      "client": "LangChain ChatOpenAI (responses)",
+      "ok": true,
+      "ms": 336.4,
+      "text": "I am the support agent for Acme, and I can help you with your question about shipping to Canada.",
+      "error": null,
+      "setup_lines": 3
+    }
+  ]
+}

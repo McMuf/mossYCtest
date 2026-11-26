@@ -1,0 +1,57 @@
+{
+  "status": 200,
+  "latency_ms": 920.5,
+  "headers": {
+    "content-type": "application/json",
+    "x-moss-box": "g904212",
+    "x-moss-request-id": "4923e64a2275419a94ce41dd403a712d",
+    "x-moss-retrieve-ms": "0.0",
+    "x-ratelimit-limit-requests": "120",
+    "x-ratelimit-limit-tokens": "600000",
+    "x-ratelimit-remaining-requests": "9",
+    "x-ratelimit-remaining-tokens": "599881",
+    "x-ratelimit-reset-requests": "1s",
+    "x-ratelimit-reset-tokens": "1s"
+  },
+  "usage": {
+    "total_tokens": 190,
+    "input_tokens": 126,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 64,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "model": "moss/fastlane-1",
+  "output_text_present": false,
+  "output_text": "[{'id': 'msg_4923e64a2275419a94ce41dd403a712d_0', 'type': 'message', 'status': 'completed', 'role': 'assistant', 'content': [{'type': 'output_text', 'text': 'I am Moss fastlane-1, a support agent for Acme. I do not have access to Acme\\'s current shipping policies or logistics data in our conversation. To confirm if we ship to Canada, please check the \"Shipping Information\" section on the Acme website or contact their direct customer support team.', 'annotations': []}]}]",
+  "top_level_keys": [
+    "created_at",
+    "error",
+    "id",
+    "incomplete_details",
+    "instructions",
+    "max_output_tokens",
+    "metadata",
+    "model",
+    "object",
+    "output",
+    "parallel_tool_calls",
+    "previous_response_id",
+    "reasoning",
+    "status",
+    "store",
+    "temperature",
+    "text",
+    "tool_choice",
+    "tools",
+    "top_p",
+    "truncation",
+    "usage",
+    "user"
+  ],
+  "cost_usd": 0.0001435,
+  "request_id": "4923e64a2275419a94ce41dd403a712d"
+}

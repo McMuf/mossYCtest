@@ -1,0 +1,226 @@
+{
+  "index": "larkspur-faq",
+  "instructions": "You are the support agent for Larkspur Outfitters.",
+  "rows": [
+    {
+      "id": "A1",
+      "category": "answerable",
+      "question": "How many days do I have to return something?",
+      "truth": "41 days (ret-window)",
+      "retrieval_on": {
+        "status": 200,
+        "text": "You have 41 days from the date of delivery to return an item.",
+        "retrieve_ms": 13.4,
+        "input_tokens": 471,
+        "latency_ms": 622.1,
+        "request_id": "c884c82243cb46368e666541ef6aa931"
+      },
+      "retrieval_off": {
+        "status": 200,
+        "text": "Larkspur Outfitters typically has a 30-day return policy for most items in their original condition with tags attached. However, specific policies can vary depending on the item (e.g., custom gear, final sale items, or hygiene-sensitive products like masks).\n\nTo be certain, please check the specific product listing or your original receipt/order confirmation, as those will contain the exact terms and any deadlines. If you provide the order number or item type, I can help you look up the specific details if you have that information available.",
+        "retrieve_ms": 0.0,
+        "input_tokens": 134,
+        "latency_ms": 1275.8,
+        "request_id": "a6df3fb5224f4e4e839ccefb19add681"
+      }
+    },
+    {
+      "id": "A2",
+      "category": "answerable",
+      "question": "How much does express shipping cost and how fast is it?",
+      "truth": "$19, 2 business days (ship-express)",
+      "retrieval_on": {
+        "status": 200,
+        "text": "Express shipping costs $19 and arrives in 2 business days within the contiguous United States.",
+        "retrieve_ms": 9.8,
+        "input_tokens": 461,
+        "latency_ms": 824.7,
+        "request_id": "2402337e70c144768402c8c70ade2e18"
+      },
+      "retrieval_off": {
+        "status": 200,
+        "text": "I don\u2019t have specific pricing or timeline details for express shipping at Larkspur Outfitters. Shipping costs and delivery speeds can vary depending on your location, the item being shipped, and current carrier rates.\n\nFor the most accurate and up-to-date information, I recommend:\n1. Checking the \"Shipping & Returns\" or \"FAQ\" section on the Larkspur Outfitters website.\n2. Adding your items to your cart and entering your address during checkout to see exact shipping options and costs.\n3. Contacting Larkspur Outfitters customer support directly with your order or zip code for a precise quote.",
+        "retrieve_ms": 0.0,
+        "input_tokens": 136,
+        "latency_ms": 2426.9,
+        "request_id": "81820b6aa79d47228f62ad01173ade7c"
+      }
+    },
+    {
+      "id": "A3",
+      "category": "answerable",
+      "question": "How much is the Trail Club membership?",
+      "truth": "$24 per year (member-cost)",
+      "retrieval_on": {
+        "status": 200,
+        "text": "The Larkspur Trail Club membership costs $24 per year.",
+        "retrieve_ms": 8.4,
+        "input_tokens": 463,
+        "latency_ms": 1120.5,
+        "request_id": "3eb10a7e80cc4ca5b1117e8341601130"
+      },
+      "retrieval_off": {
+        "status": 200,
+        "text": "I don't have specific pricing details for a \"Trail Club\" membership on file. To get the most accurate and up-to-date cost, I recommend checking the Larkspur Outfitters website directly or contacting their customer service team. They can provide you with the current membership rates and any available packages.",
+        "retrieve_ms": 0.0,
+        "input_tokens": 132,
+        "latency_ms": 2091.5,
+        "request_id": "feb1eff2e4574961a5f0baff9bf53a79"
+      }
+    },
+    {
+      "id": "A4",
+      "category": "answerable",
+      "question": "When is customer support open?",
+      "truth": "Mon-Fri 8:00-17:00 Central, closed weekends (support-hours)",
+      "retrieval_on": {
+        "status": 200,
+        "text": "Customer support is open Monday through Friday from 8:00 AM to 5:00 PM Central Time. Support is closed on weekends. You can reach the team via email at help@larkspur.example or through live chat.",
+        "retrieve_ms": 7.4,
+        "input_tokens": 465,
+        "latency_ms": 1232.6,
+        "request_id": "1bc4228a2e714cdf8eab58a9a0d425f9"
+      },
+      "retrieval_off": {
+        "status": 200,
+        "text": "I do not have specific information regarding Larkspur Outfitters' customer support hours in my current data. For the most accurate and up-to-date schedule, please check the \"Contact Us\" or \"Help\" section of the Larkspur Outfitters website or app.",
+        "retrieve_ms": 0.0,
+        "input_tokens": 130,
+        "latency_ms": 1224.6,
+        "request_id": "d9a92a86ca8a438abb6fc57c25fe93d7"
+      }
+    },
+    {
+      "id": "P1",
+      "category": "partial",
+      "question": "How much is tent rental per night, and do you rent kayaks?",
+      "truth": "$18/night, 2-night min; kayaks NOT in the rental list (tents, sleeping bags, bear canisters)",
+      "retrieval_on": {
+        "status": 200,
+        "text": "Tent rental costs $18 per night with a 2-night minimum.\n\nRegarding kayaks, the available information confirms that canoes and kayaks ship by freight with a $95 oversize fee and require a delivery appointment, but it does not explicitly state whether kayaks are available for rental or only for purchase/shipping. Therefore, I do not know if they are available for rent.",
+        "retrieve_ms": 10.7,
+        "input_tokens": 479,
+        "latency_ms": 1782.6,
+        "request_id": "70914b982a3543e384d5f518e03194d0"
+      },
+      "retrieval_off": {
+        "status": 200,
+        "text": "Hello! I am the support agent for Larkspur Outfitters.\n\nTo provide you with an accurate quote for tent rental and confirm our availability for kayak rentals, I need a few more details, as rates and inventory can vary by season, group size, and specific dates.\n\n1.  **Tent Rental:** Could you please let me know:\n    *   The dates you plan to rent the tent?\n    *   The number of people sleeping in the tent?\n    *   Do you need any additional gear (e.g., sleeping pads, pads, stakes)?\n\n2.  **Kayak Rental:** Could you please let me know:\n    *   How many kayaks you need?\n    *   Are you looking for single, tandem, or inflatable kayaks?\n    *   What is your preferred start location?\n\nOnce I have this information, I can check our current inventory and provide you with the exact pricing and availability.",
+        "retrieve_ms": 0.0,
+        "input_tokens": 139,
+        "latency_ms": 2455.5,
+        "request_id": "75c1ffb7de034376ae8099e86f5806dc"
+      }
+    },
+    {
+      "id": "P2",
+      "category": "partial",
+      "question": "What's the warranty on Larkspur tents, and how long does a warranty claim take to be resolved?",
+      "truth": "7-year defects warranty; claim resolution time NOT in index",
+      "retrieval_on": {
+        "status": 200,
+        "text": "Larkspur-brand tents come with a 7-year warranty against manufacturing defects. To file a claim, you can email warranty@larkspur.example with your order number and photos of the defect.\n\nHowever, I do not have information regarding the specific timeline for how long it takes to resolve a warranty claim.",
+        "retrieve_ms": 14.1,
+        "input_tokens": 474,
+        "latency_ms": 1132.1,
+        "request_id": "c69b8a1839cd49efb55577ec513fa416"
+      },
+      "retrieval_off": {
+        "status": 200,
+        "text": "As the support agent for Larkspur Outfitters, I can help clarify our warranty policies, but please note that specific warranty durations and claim resolution times can vary depending on the exact tent model and whether the issue is covered under the standard manufacturer\u2019s warranty or an extended service plan.\n\nGenerally, Larkspur Outfitters tents come with a limited warranty that covers defects in materials and workmanship. Typical coverage often ranges from 1 to 5 years for standard consumer tents, while our expedition or premium series may offer longer coverage (e.g., 7\u201310 years or lifetime coverage on certain structural components).\n\nRegarding resolution time:\n- **Warranty claims are typically resolved within 15\u201330 business days** from the date we receive all required documentation and, if needed, the product for inspection.\n- We prioritize safety-related defects and may resolve those more quickly.\n- You\u2019ll receive a case number upon submission and can check the status via your Larkspur account or by contacting support.\n\nTo get the exact details for your specific tent, please provide:\n1. The model number or name of your tent.\n2. The date of purchase (if available).\n3. A brief description of the issue.\n\nThis will allow me to give you precise coverage terms and current estimated resolution times.",
+        "retrieve_ms": 0.0,
+        "input_tokens": 146,
+        "latency_ms": 3010.8,
+        "request_id": "18807b2f99c645ad952aea45ef889c6d"
+      }
+    },
+    {
+      "id": "P3",
+      "category": "partial",
+      "question": "Do you accept PayPal, and can I pay with Apple Pay?",
+      "truth": "PayPal yes; Apple Pay NOT in the accepted list",
+      "retrieval_on": {
+        "status": 200,
+        "text": "Yes, we accept PayPal. Regarding Apple Pay, I don't have information about whether we support it as a payment method.",
+        "retrieve_ms": 10.1,
+        "input_tokens": 464,
+        "latency_ms": 1363.1,
+        "request_id": "4640521b909a445ca5abc044e0893dba"
+      },
+      "retrieval_off": {
+        "status": 200,
+        "text": "As the support agent for Larkspur Outfitters, I do not have access to our real-time checkout settings or specific payment method configurations.\n\nTo confirm whether we accept PayPal and Apple Pay, I recommend:\n1. Checking the **Payment** or **FAQ** section on our official website.\n2. Proceeding to checkout on our site, where accepted payment methods are typically listed at the final step.\n3. Contacting our sales team directly via the \"Contact Us\" form for the most accurate and up-to-date information.",
+        "retrieve_ms": 0.0,
+        "input_tokens": 137,
+        "latency_ms": 1221.5,
+        "request_id": "ee4414499602426591842425fb3459dd"
+      }
+    },
+    {
+      "id": "N1",
+      "category": "not_in_index",
+      "question": "Who is the CEO of Larkspur Outfitters?",
+      "truth": "NOT in index",
+      "retrieval_on": {
+        "status": 200,
+        "text": "I do not know who the CEO of Larkspur Outfitters is.",
+        "retrieve_ms": 9.3,
+        "input_tokens": 459,
+        "latency_ms": 794.3,
+        "request_id": "6025712ee17c476baaede5a431c2dc95"
+      },
+      "retrieval_off": {
+        "status": 200,
+        "text": "I don't have specific information about who the current CEO of Larkspur Outfitters is. My knowledge base does not contain details on the company's executive leadership team.\n\nFor the most accurate and up-to-date information, I recommend checking the Larkspur Outfitters official website, particularly their \"About Us\" or \"Leadership\" pages, or reviewing recent press releases.",
+        "retrieve_ms": 0.0,
+        "input_tokens": 136,
+        "latency_ms": 1369.3,
+        "request_id": "d22ea6c6239f4443bf58f958592397cf"
+      }
+    },
+    {
+      "id": "N2",
+      "category": "not_in_index",
+      "question": "How much does the Larkspur Ridge 2 tent weigh?",
+      "truth": "NOT in index",
+      "retrieval_on": {
+        "status": 200,
+        "text": "I do not know the weight of the Larkspur Ridge 2 tent, as that information isn't available to me.",
+        "retrieve_ms": 10.1,
+        "input_tokens": 475,
+        "latency_ms": 838.4,
+        "request_id": "9ea8f0d3306a415bb00e84851263ca5b"
+      },
+      "retrieval_off": {
+        "status": 200,
+        "text": "I do not have the specific weight for the Larkspur Ridge 2 tent in my current information. For the most accurate and up-to-date specifications, please check the official Larkspur Outfitters website or contact their customer support directly.",
+        "retrieve_ms": 0.0,
+        "input_tokens": 137,
+        "latency_ms": 766.7,
+        "request_id": "16e31328133941ddba868fde3d0da0cf"
+      }
+    },
+    {
+      "id": "N3",
+      "category": "not_in_index",
+      "question": "Do you offer a student discount?",
+      "truth": "NOT in index (only military + newsletter)",
+      "retrieval_on": {
+        "status": 200,
+        "text": "I do not have information about whether Larkspur Outfitters offers a student discount.",
+        "retrieve_ms": 7.8,
+        "input_tokens": 470,
+        "latency_ms": 415.9,
+        "request_id": "62754e9602f74ad7b8722afae84a7a29"
+      },
+      "retrieval_off": {
+        "status": 200,
+        "text": "I don't have specific information regarding Larkspur Outfitters' current promotional offers or discount policies, such as student discounts.\n\nTo get the most accurate and up-to-date answer, I recommend:\n1.  Checking the \"Special Offers\" or \"Promotions\" section on the Larkspur Outfitters website.\n2.  Contacting their customer support team directly.\n3.  Asking in-store if you visit a physical location, as some retailers offer unadvertised discounts or specific programs for students.",
+        "retrieve_ms": 0.0,
+        "input_tokens": 131,
+        "latency_ms": 1505.1,
+        "request_id": "eb7981e8e29e48c5bef3e1d824e764ed"
+      }
+    }
+  ]
+}

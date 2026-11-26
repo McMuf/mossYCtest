@@ -1,0 +1,8 @@
+{
+  "type": "object",
+  "properties": {
+    "opens": {"type": "string"},
+    "closes": {"type": "string"}
+  },
+  "required": ["opens", "closes"]
+}

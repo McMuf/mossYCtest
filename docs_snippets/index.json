@@ -1,0 +1,380 @@
+[
+  {
+    "id": "quickstart#01",
+    "page": "quickstart",
+    "n": 1,
+    "lang": "bash",
+    "title": "bash",
+    "section": "Get your project id and key",
+    "path": "docs_snippets/quickstart/01_bash_bash.sh"
+  },
+  {
+    "id": "quickstart#02",
+    "page": "quickstart",
+    "n": 2,
+    "lang": "bash",
+    "title": "Python",
+    "section": "Install a client",
+    "path": "docs_snippets/quickstart/02_bash_python.sh"
+  },
+  {
+    "id": "quickstart#03",
+    "page": "quickstart",
+    "n": 3,
+    "lang": "bash",
+    "title": "JavaScript",
+    "section": "Install a client",
+    "path": "docs_snippets/quickstart/03_bash_javascript.sh"
+  },
+  {
+    "id": "quickstart#04",
+    "page": "quickstart",
+    "n": 4,
+    "lang": "bash",
+    "title": "OpenAI client",
+    "section": "Install a client",
+    "path": "docs_snippets/quickstart/04_bash_openai-client.sh"
+  },
+  {
+    "id": "quickstart#05",
+    "page": "quickstart",
+    "n": 5,
+    "lang": "bash",
+    "title": "curl",
+    "section": "Get a response",
+    "path": "docs_snippets/quickstart/05_bash_curl.sh"
+  },
+  {
+    "id": "quickstart#06",
+    "page": "quickstart",
+    "n": 6,
+    "lang": "python",
+    "title": "Python",
+    "section": "Get a response",
+    "path": "docs_snippets/quickstart/06_python_python.py"
+  },
+  {
+    "id": "quickstart#07",
+    "page": "quickstart",
+    "n": 7,
+    "lang": "typescript",
+    "title": "JavaScript",
+    "section": "Get a response",
+    "path": "docs_snippets/quickstart/07_typescript_javascript.ts"
+  },
+  {
+    "id": "quickstart#08",
+    "page": "quickstart",
+    "n": 8,
+    "lang": "python",
+    "title": "OpenAI client",
+    "section": "Get a response",
+    "path": "docs_snippets/quickstart/08_python_openai-client.py"
+  },
+  {
+    "id": "quickstart#09",
+    "page": "quickstart",
+    "n": 9,
+    "lang": "bash",
+    "title": "curl",
+    "section": "Stream it",
+    "path": "docs_snippets/quickstart/09_bash_curl.sh"
+  },
+  {
+    "id": "quickstart#10",
+    "page": "quickstart",
+    "n": 10,
+    "lang": "python",
+    "title": "Python",
+    "section": "Stream it",
+    "path": "docs_snippets/quickstart/10_python_python.py"
+  },
+  {
+    "id": "quickstart#11",
+    "page": "quickstart",
+    "n": 11,
+    "lang": "typescript",
+    "title": "JavaScript",
+    "section": "Stream it",
+    "path": "docs_snippets/quickstart/11_typescript_javascript.ts"
+  },
+  {
+    "id": "quickstart#12",
+    "page": "quickstart",
+    "n": 12,
+    "lang": "python",
+    "title": "Python",
+    "section": "Ground it in your data",
+    "path": "docs_snippets/quickstart/12_python_python.py"
+  },
+  {
+    "id": "quickstart#13",
+    "page": "quickstart",
+    "n": 13,
+    "lang": "typescript",
+    "title": "JavaScript",
+    "section": "Ground it in your data",
+    "path": "docs_snippets/quickstart/13_typescript_javascript.ts"
+  },
+  {
+    "id": "quickstart#14",
+    "page": "quickstart",
+    "n": 14,
+    "lang": "bash",
+    "title": "curl",
+    "section": "Pick a model",
+    "path": "docs_snippets/quickstart/14_bash_curl.sh"
+  },
+  {
+    "id": "quickstart#15",
+    "page": "quickstart",
+    "n": 15,
+    "lang": "python",
+    "title": "Python",
+    "section": "Pick a model",
+    "path": "docs_snippets/quickstart/15_python_python.py"
+  },
+  {
+    "id": "quickstart#16",
+    "page": "quickstart",
+    "n": 16,
+    "lang": "typescript",
+    "title": "JavaScript",
+    "section": "Pick a model",
+    "path": "docs_snippets/quickstart/16_typescript_javascript.ts"
+  },
+  {
+    "id": "openai-compatibility#01",
+    "page": "openai-compatibility",
+    "n": 1,
+    "lang": "text",
+    "title": "text",
+    "section": "Set the base URL and key",
+    "path": "docs_snippets/openai-compatibility/01_text_text.txt"
+  },
+  {
+    "id": "openai-compatibility#02",
+    "page": "openai-compatibility",
+    "n": 2,
+    "lang": "text",
+    "title": "text",
+    "section": "Set the base URL and key",
+    "path": "docs_snippets/openai-compatibility/02_text_text.txt"
+  },
+  {
+    "id": "openai-compatibility#03",
+    "page": "openai-compatibility",
+    "n": 3,
+    "lang": "bash",
+    "title": "curl",
+    "section": "Point an OpenAI client at Moss",
+    "path": "docs_snippets/openai-compatibility/03_bash_curl.sh"
+  },
+  {
+    "id": "openai-compatibility#04",
+    "page": "openai-compatibility",
+    "n": 4,
+    "lang": "python",
+    "title": "Python",
+    "section": "Point an OpenAI client at Moss",
+    "path": "docs_snippets/openai-compatibility/04_python_python.py"
+  },
+  {
+    "id": "openai-compatibility#05",
+    "page": "openai-compatibility",
+    "n": 5,
+    "lang": "typescript",
+    "title": "JavaScript",
+    "section": "Point an OpenAI client at Moss",
+    "path": "docs_snippets/openai-compatibility/05_typescript_javascript.ts"
+  },
+  {
+    "id": "openai-compatibility#06",
+    "page": "openai-compatibility",
+    "n": 6,
+    "lang": "typescript",
+    "title": "Vercel AI SDK",
+    "section": "Point an OpenAI client at Moss",
+    "path": "docs_snippets/openai-compatibility/06_typescript_vercel-ai-sdk.ts"
+  },
+  {
+    "id": "openai-compatibility#07",
+    "page": "openai-compatibility",
+    "n": 7,
+    "lang": "bash",
+    "title": "curl",
+    "section": "Responses or Chat Completions",
+    "path": "docs_snippets/openai-compatibility/07_bash_curl.sh"
+  },
+  {
+    "id": "openai-compatibility#08",
+    "page": "openai-compatibility",
+    "n": 8,
+    "lang": "python",
+    "title": "Python",
+    "section": "Responses or Chat Completions",
+    "path": "docs_snippets/openai-compatibility/08_python_python.py"
+  },
+  {
+    "id": "openai-compatibility#09",
+    "page": "openai-compatibility",
+    "n": 9,
+    "lang": "typescript",
+    "title": "JavaScript",
+    "section": "Responses or Chat Completions",
+    "path": "docs_snippets/openai-compatibility/09_typescript_javascript.ts"
+  },
+  {
+    "id": "openai-compatibility#10",
+    "page": "openai-compatibility",
+    "n": 10,
+    "lang": "json",
+    "title": "400 - Bad Request",
+    "section": "What is different from OpenAI",
+    "path": "docs_snippets/openai-compatibility/10_json_400-bad-request.json"
+  },
+  {
+    "id": "streaming#01",
+    "page": "streaming",
+    "n": 1,
+    "lang": "bash",
+    "title": "curl",
+    "section": "Stream a response",
+    "path": "docs_snippets/streaming/01_bash_curl.sh"
+  },
+  {
+    "id": "streaming#02",
+    "page": "streaming",
+    "n": 2,
+    "lang": "python",
+    "title": "Python",
+    "section": "Stream a response",
+    "path": "docs_snippets/streaming/02_python_python.py"
+  },
+  {
+    "id": "streaming#03",
+    "page": "streaming",
+    "n": 3,
+    "lang": "typescript",
+    "title": "JavaScript",
+    "section": "Stream a response",
+    "path": "docs_snippets/streaming/03_typescript_javascript.ts"
+  },
+  {
+    "id": "streaming#04",
+    "page": "streaming",
+    "n": 4,
+    "lang": "python",
+    "title": "OpenAI client",
+    "section": "Stream a response",
+    "path": "docs_snippets/streaming/04_python_openai-client.py"
+  },
+  {
+    "id": "streaming#05",
+    "page": "streaming",
+    "n": 5,
+    "lang": "bash",
+    "title": "curl",
+    "section": "Stream Chat Completions",
+    "path": "docs_snippets/streaming/05_bash_curl.sh"
+  },
+  {
+    "id": "streaming#06",
+    "page": "streaming",
+    "n": 6,
+    "lang": "python",
+    "title": "OpenAI client",
+    "section": "Stream Chat Completions",
+    "path": "docs_snippets/streaming/06_python_openai-client.py"
+  },
+  {
+    "id": "streaming#07",
+    "page": "streaming",
+    "n": 7,
+    "lang": "text",
+    "title": "text",
+    "section": "Stream Chat Completions",
+    "path": "docs_snippets/streaming/07_text_text.txt"
+  },
+  {
+    "id": "streaming#08",
+    "page": "streaming",
+    "n": 8,
+    "lang": "python",
+    "title": "Python",
+    "section": "Stop early",
+    "path": "docs_snippets/streaming/08_python_python.py"
+  },
+  {
+    "id": "streaming#09",
+    "page": "streaming",
+    "n": 9,
+    "lang": "typescript",
+    "title": "JavaScript",
+    "section": "Stop early",
+    "path": "docs_snippets/streaming/09_typescript_javascript.ts"
+  },
+  {
+    "id": "tasks#01",
+    "page": "tasks",
+    "n": 1,
+    "lang": "bash",
+    "title": "curl",
+    "section": "Run a task",
+    "path": "docs_snippets/tasks/01_bash_curl.sh"
+  },
+  {
+    "id": "tasks#02",
+    "page": "tasks",
+    "n": 2,
+    "lang": "python",
+    "title": "Python",
+    "section": "Run a task",
+    "path": "docs_snippets/tasks/02_python_python.py"
+  },
+  {
+    "id": "tasks#03",
+    "page": "tasks",
+    "n": 3,
+    "lang": "typescript",
+    "title": "JavaScript",
+    "section": "Run a task",
+    "path": "docs_snippets/tasks/03_typescript_javascript.ts"
+  },
+  {
+    "id": "tasks#04",
+    "page": "tasks",
+    "n": 4,
+    "lang": "bash",
+    "title": "bash",
+    "section": "Follow a task",
+    "path": "docs_snippets/tasks/04_bash_bash.sh"
+  },
+  {
+    "id": "tasks#05",
+    "page": "tasks",
+    "n": 5,
+    "lang": "json",
+    "title": "json",
+    "section": "Set the environment",
+    "path": "docs_snippets/tasks/05_json_json.json"
+  },
+  {
+    "id": "tasks#06",
+    "page": "tasks",
+    "n": 6,
+    "lang": "json",
+    "title": "json",
+    "section": "Read the result",
+    "path": "docs_snippets/tasks/06_json_json.json"
+  },
+  {
+    "id": "tasks#07",
+    "page": "tasks",
+    "n": 7,
+    "lang": "bash",
+    "title": "bash",
+    "section": "Download files",
+    "path": "docs_snippets/tasks/07_bash_bash.sh"
+  }
+]

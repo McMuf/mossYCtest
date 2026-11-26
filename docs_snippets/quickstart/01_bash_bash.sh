@@ -1,0 +1,2 @@
+export MOSS_PROJECT_ID=your_project_id
+export MOSS_PROJECT_KEY=your_project_key

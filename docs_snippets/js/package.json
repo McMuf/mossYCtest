@@ -1,0 +1,1 @@
+{"name":"moss-doc-snippets","private":true,"type":"module","dependencies":{"@ai-sdk/openai":"^4.0.125","@moss-js/moss":"^1.26.0","ai":"^7.0.183","openai":"^7.65.0","tsx":"^4.23.15"}}

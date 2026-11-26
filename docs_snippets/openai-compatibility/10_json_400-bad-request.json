@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "previous_response_id is not supported. Send the whole conversation in input.",
+    "type": "invalid_request_error",
+    "code": "unsupported_parameter"
+  }
+}
