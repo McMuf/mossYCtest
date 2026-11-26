@@ -1,0 +1,560 @@
+{
+  "models_endpoint": [
+    "moss/fastlane-1",
+    "openai/gpt-6-luna",
+    "openai/gpt-6.1-terra",
+    "openai/gpt-6.1-sol",
+    "openai/gpt-6-astra",
+    "anthropic/claude-haiku-5.5",
+    "anthropic/claude-sonnet-5.5",
+    "anthropic/claude-opus-5.5",
+    "anthropic/claude-fable-5.1",
+    "google/gemini-3.8-flash",
+    "google/gemini-3.5-flash-lite",
+    "google/gemini-4-argon",
+    "z-ai/glm-5.3",
+    "moonshotai/kimi-k3",
+    "deepseek/deepseek-v4.1-flash",
+    "qwen/qwen3.8-flash",
+    "deepseek/deepseek-v4.1-flash-1017",
+    "z-ai/glm-5.3-flash",
+    "minimax/minimax-m3.1-flash"
+  ],
+  "doc_models": [
+    "moss/fastlane-1",
+    "openai/gpt-6-luna",
+    "openai/gpt-6.1-terra",
+    "openai/gpt-6.1-sol",
+    "openai/gpt-6-astra",
+    "anthropic/claude-haiku-5.5",
+    "anthropic/claude-sonnet-5.5",
+    "anthropic/claude-opus-5.5",
+    "anthropic/claude-fable-5.1",
+    "google/gemini-3.8-flash",
+    "google/gemini-3.5-flash-lite",
+    "google/gemini-4-argon",
+    "z-ai/glm-5.3",
+    "z-ai/glm-5.3-flash",
+    "moonshotai/kimi-k3",
+    "deepseek/deepseek-v4.1-flash",
+    "deepseek/deepseek-v4.1-flash-1017",
+    "minimax/minimax-m3.1-flash",
+    "qwen/qwen3.8-flash"
+  ],
+  "in_docs_not_endpoint": [],
+  "in_endpoint_not_docs": [],
+  "calls": [
+    {
+      "model": "moss/fastlane-1",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "moss/fastlane-1",
+      "text": "OK",
+      "ms": 279.2,
+      "usage": {
+        "total_tokens": 95,
+        "input_tokens": 93,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 2,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "request_id": "c5b21b3369f14cfa92c36d130a7590e3"
+    },
+    {
+      "model": "openai/gpt-6-luna",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "openai/gpt-6-luna",
+      "text": "OK",
+      "ms": 1321.7,
+      "usage": {
+        "total_tokens": 34,
+        "input_tokens": 29,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "request_id": "41e50a67a808492a89ef457317bbd786"
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "openai/gpt-6.1-terra",
+      "text": "OK",
+      "ms": 1172.6,
+      "usage": {
+        "total_tokens": 34,
+        "input_tokens": 29,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "request_id": "721aff4b946b45959365cf35f63b5550"
+    },
+    {
+      "model": "openai/gpt-6.1-sol",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "openai/gpt-6.1-sol",
+      "text": "OK",
+      "ms": 1311.6,
+      "usage": {
+        "total_tokens": 34,
+        "input_tokens": 29,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "request_id": "e532ce6933f545689c176e3b832817c0"
+    },
+    {
+      "model": "openai/gpt-6-astra",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "openai/gpt-6-astra",
+      "text": "OK",
+      "ms": 1342.7,
+      "usage": {
+        "total_tokens": 34,
+        "input_tokens": 29,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "request_id": "483a1993e9294432b29553c11dfe0ecf"
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "anthropic/claude-haiku-5.5",
+      "text": "OK",
+      "ms": 602.6,
+      "usage": {
+        "total_tokens": 39,
+        "input_tokens": 35,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 4,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "request_id": "16fbae3bbe04498e912c0f49096425df"
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "anthropic/claude-sonnet-5.5",
+      "text": "OK",
+      "ms": 671.3,
+      "usage": {
+        "total_tokens": 39,
+        "input_tokens": 35,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 4,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "request_id": "c5bd4dce110e4bef87024c4f200f9498"
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "anthropic/claude-opus-5.5",
+      "text": "OK",
+      "ms": 602.2,
+      "usage": {
+        "total_tokens": 40,
+        "input_tokens": 36,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 4,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "request_id": "23906e870f64438f8c27860678e01b37"
+    },
+    {
+      "model": "anthropic/claude-fable-5.1",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "anthropic/claude-fable-5.1",
+      "text": "OK",
+      "ms": 793.3,
+      "usage": {
+        "total_tokens": 40,
+        "input_tokens": 36,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 4,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "request_id": "9a04c9a7c9e449e6817d13d5a48fd534"
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "google/gemini-3.8-flash",
+      "text": "OK",
+      "ms": 2025.9,
+      "usage": {
+        "total_tokens": 84,
+        "input_tokens": 26,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 58,
+        "output_tokens_details": {
+          "reasoning_tokens": 57
+        }
+      },
+      "request_id": "3263ef12a22e4086bbab0c38c3a7a18f"
+    },
+    {
+      "model": "google/gemini-3.5-flash-lite",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "google/gemini-3.5-flash-lite",
+      "text": "OK",
+      "ms": 805.8,
+      "usage": {
+        "total_tokens": 27,
+        "input_tokens": 26,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 1,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "request_id": "2cbfccabc2f441198b8f52037e94f279"
+    },
+    {
+      "model": "google/gemini-4-argon",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "google/gemini-4-argon",
+      "text": "OK",
+      "ms": 6866.1,
+      "usage": {
+        "total_tokens": 65,
+        "input_tokens": 60,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "request_id": "b1f1a109a4ce4f6cb9019140a84794ee"
+    },
+    {
+      "model": "z-ai/glm-5.3",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "z-ai/glm-5.3",
+      "text": "OK",
+      "ms": 1694.2,
+      "usage": {
+        "total_tokens": 50,
+        "input_tokens": 33,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 17,
+        "output_tokens_details": {
+          "reasoning_tokens": 15
+        }
+      },
+      "request_id": "98240227f980481e8ee8616804f82f74"
+    },
+    {
+      "model": "z-ai/glm-5.3-flash",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "z-ai/glm-5.3-flash",
+      "text": "OK",
+      "ms": 806.1,
+      "usage": {
+        "total_tokens": 60,
+        "input_tokens": 33,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 27,
+        "output_tokens_details": {
+          "reasoning_tokens": 24
+        }
+      },
+      "request_id": "686cb308d15442c5b895a322d9d42359"
+    },
+    {
+      "model": "moonshotai/kimi-k3",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "moonshotai/kimi-k3",
+      "text": "OK",
+      "ms": 763.3,
+      "usage": {
+        "total_tokens": 129,
+        "input_tokens": 115,
+        "input_tokens_details": {
+          "cached_tokens": 64
+        },
+        "output_tokens": 14,
+        "output_tokens_details": {
+          "reasoning_tokens": 3
+        }
+      },
+      "request_id": "9d98347a8b5e441aa624e07f8f99a6e8"
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "deepseek/deepseek-v4.1-flash",
+      "text": "OK",
+      "ms": 410.9,
+      "usage": {
+        "total_tokens": 67,
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 17,
+        "output_tokens_details": {
+          "reasoning_tokens": 14
+        }
+      },
+      "request_id": "42a9bd055f7243da9e303b0535ebca10"
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "deepseek/deepseek-v4.1-flash-1017",
+      "text": "OK",
+      "ms": 478.0,
+      "usage": {
+        "total_tokens": 66,
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 13
+        }
+      },
+      "request_id": "e8e0cc6edde2490595db982d39bd4abe"
+    },
+    {
+      "model": "minimax/minimax-m3.1-flash",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "minimax/minimax-m3.1-flash",
+      "text": "OK",
+      "ms": 729.5,
+      "usage": {
+        "total_tokens": 224,
+        "input_tokens": 200,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 24,
+        "output_tokens_details": {
+          "reasoning_tokens": 20
+        }
+      },
+      "request_id": "60f1a5045df94f9da7bfe0992054508c"
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "qwen/qwen3.8-flash",
+      "text": "OK",
+      "ms": 1345.7,
+      "usage": {
+        "total_tokens": 109,
+        "input_tokens": 76,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 33,
+        "output_tokens_details": {
+          "reasoning_tokens": 29
+        }
+      },
+      "request_id": "75b45a7963c74f1b8ac4c41484927765"
+    },
+    {
+      "model": "moss",
+      "http": 200,
+      "code": null,
+      "type": null,
+      "message": null,
+      "status": "completed",
+      "model_reported": "moss/fastlane-1",
+      "text": "OK",
+      "ms": 225.9,
+      "usage": {
+        "total_tokens": 95,
+        "input_tokens": 93,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 2,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "request_id": "508e72b0528b46e4888e5b38e8dc2703"
+    },
+    {
+      "model": "openai/gpt-5-made-up",
+      "http": 400,
+      "code": "model_not_found",
+      "type": "invalid_request_error",
+      "message": "Unknown model openai/gpt-5-made-up. Send model moss/fastlane-1, or a vendor model name with your own key in X-Moss-Provider-Key.",
+      "status": null,
+      "model_reported": null,
+      "text": "",
+      "ms": 190.3,
+      "usage": null,
+      "request_id": "1c1f0aca3c6a4649b3b36dae06b2cb5f"
+    },
+    {
+      "model": "gpt-6-luna",
+      "http": 400,
+      "code": "missing_provider_key",
+      "type": "invalid_request_error",
+      "message": "Model gpt-6-luna runs on your own openai key. Send the key in the X-Moss-Provider-Key header, or send model moss/fastlane-1.",
+      "status": null,
+      "model_reported": null,
+      "text": "",
+      "ms": 597.4,
+      "usage": null,
+      "request_id": "889cd22c71294e4294a4066575230882"
+    }
+  ],
+  "summary": {
+    "doc_models": 19,
+    "worked": [
+      "moss/fastlane-1",
+      "openai/gpt-6-luna",
+      "openai/gpt-6.1-terra",
+      "openai/gpt-6.1-sol",
+      "openai/gpt-6-astra",
+      "anthropic/claude-haiku-5.5",
+      "anthropic/claude-sonnet-5.5",
+      "anthropic/claude-opus-5.5",
+      "anthropic/claude-fable-5.1",
+      "google/gemini-3.8-flash",
+      "google/gemini-3.5-flash-lite",
+      "google/gemini-4-argon",
+      "z-ai/glm-5.3",
+      "z-ai/glm-5.3-flash",
+      "moonshotai/kimi-k3",
+      "deepseek/deepseek-v4.1-flash",
+      "deepseek/deepseek-v4.1-flash-1017",
+      "minimax/minimax-m3.1-flash",
+      "qwen/qwen3.8-flash"
+    ],
+    "model_not_enabled": [],
+    "other_failures": []
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "system_prompt_chars": 9217,
+  "rows": [
+    {
+      "i": 0,
+      "api": "responses",
+      "input_tokens": 2358,
+      "cached_tokens": 0,
+      "cached_pct": 0.0,
+      "ms": 765.1,
+      "cost_usd": 0.0006367,
+      "request_id": "7e06e854aa6944a89325c76b294ed46c"
+    },
+    {
+      "i": 1,
+      "api": "chat",
+      "input_tokens": 2359,
+      "cached_tokens": 1600,
+      "cached_pct": 67.8,
+      "ms": 541.5,
+      "cost_usd": 0.0003008,
+      "request_id": "10ad12d5c8494fa6929d2a5687df50e9"
+    },
+    {
+      "i": 2,
+      "api": "responses",
+      "input_tokens": 2359,
+      "cached_tokens": 1600,
+      "cached_pct": 67.8,
+      "ms": 653.2,
+      "cost_usd": 0.000264,
+      "request_id": "0f786b4e3ad24bf5b2a560499e1f21b8"
+    },
+    {
+      "i": 3,
+      "api": "chat",
+      "input_tokens": 2358,
+      "cached_tokens": 1600,
+      "cached_pct": 67.9,
+      "ms": 539.5,
+      "cost_usd": 0.000276,
+      "request_id": "e36c96925dc94764acdde49bb2e002f2"
+    },
+    {
+      "i": 4,
+      "api": "responses",
+      "input_tokens": 2358,
+      "cached_tokens": 1600,
+      "cached_pct": 67.9,
+      "ms": 959.7,
+      "cost_usd": 0.0003408,
+      "request_id": "d8e4db0319d2478baf61613122e78866"
+    },
+    {
+      "i": 5,
+      "api": "chat",
+      "input_tokens": 2357,
+      "cached_tokens": 1600,
+      "cached_pct": 67.9,
+      "ms": 1141.0,
+      "cost_usd": 0.0002932,
+      "request_id": "91eee85f5fb24f3883121d9b8b3365fd"
+    }
+  ],
+  "first_call_cost": 0.0006367,
+  "later_median_cached_pct": 67.9,
+  "cost_if_uncached_each": 0.0005895
+}

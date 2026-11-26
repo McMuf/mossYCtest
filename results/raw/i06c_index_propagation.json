@@ -1,0 +1,93 @@
+{
+  "update": {
+    "label": "propagation: update to 12 days",
+    "mutation_result": {
+      "doc_count": "1",
+      "index_name": "faq",
+      "job_id": "7a1669bc-9f35-420c-926f-2eac44809805"
+    },
+    "job_done_s": 4.9,
+    "propagated": true,
+    "seconds_to_reflect": 57.8,
+    "polls": [
+      {
+        "t": 5.4,
+        "text": "Yes, we ship to Canada and the US. Delivery takes 5 to 7 business days.",
+        "request_id": "cb89ddf200c8424a887425abbee5c9d7"
+      },
+      {
+        "t": 16.2,
+        "text": "Yes, we ship to Canada. Delivery typically takes 5 to 7 business days.",
+        "request_id": "4081aad628bc4b1c823d4237043f5d36"
+      },
+      {
+        "t": 26.6,
+        "text": "Yes, we ship to Canada. Delivery takes 5 to 7 business days.",
+        "request_id": "23cffbd5bdaa43e79a79bc7ee043cc6c"
+      },
+      {
+        "t": 37.0,
+        "text": "Yes, we ship to Canada. Delivery takes 5 to 7 business days.",
+        "request_id": "5fd24afdfac3469db125708af729c6a6"
+      },
+      {
+        "t": 47.4,
+        "text": "Yes, we ship to Canada. Delivery takes 5 to 7 business days.",
+        "request_id": "fd0a9d50d7654b009b66795f1fbef0df"
+      },
+      {
+        "t": 57.8,
+        "text": "Yes, we ship to Canada. Delivery takes 12 business days.",
+        "request_id": "efbd6e929dce451e9d652a2ebffebd10"
+      }
+    ]
+  },
+  "restore": {
+    "label": "propagation: restore 5 to 7",
+    "mutation_result": {
+      "doc_count": "1",
+      "index_name": "faq",
+      "job_id": "90609b28-1170-4177-8490-72fdd968a100"
+    },
+    "job_done_s": 5.8,
+    "propagated": true,
+    "seconds_to_reflect": 69.2,
+    "polls": [
+      {
+        "t": 6.2,
+        "text": "Yes, we ship to Canada. Delivery takes 12 business days.",
+        "request_id": "f013de643ddc4ba1af5bc5b196459cb9"
+      },
+      {
+        "t": 16.7,
+        "text": "Yes, we ship to Canada. Delivery takes 12 business days.",
+        "request_id": "c8230b7566ab45c59ce1ac92d0104b08"
+      },
+      {
+        "t": 27.1,
+        "text": "Yes, we ship to Canada. Delivery takes 12 business days.",
+        "request_id": "049d55f09e554d5d88a6231910013a2e"
+      },
+      {
+        "t": 37.7,
+        "text": "Yes, we ship to Canada. Delivery takes 12 business days.",
+        "request_id": "40e1fc232ce44842a7207d0d106eb5b3"
+      },
+      {
+        "t": 48.1,
+        "text": "Yes, we ship to Canada. Delivery takes 12 business days.",
+        "request_id": "c267b5103ee247388fbd03e4e7311598"
+      },
+      {
+        "t": 58.5,
+        "text": "Yes, we ship to Canada. Delivery takes 12 business days.",
+        "request_id": "f23e10e8fb0e41a69bbf59068fbc8830"
+      },
+      {
+        "t": 69.2,
+        "text": "Yes, we ship to Canada. Delivery takes 5 to 7 business days.",
+        "request_id": "941377943d264bdfaf2fb91434ede51e"
+      }
+    ]
+  }
+}

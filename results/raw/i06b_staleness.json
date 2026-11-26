@@ -1,0 +1,25 @@
+{
+  "doc4_now": "Do you ship to Canada? Yes. Delivery takes 12 business days.",
+  "cache_on": {
+    "label": "staleness: exact quickstart request, cache on",
+    "ms": 423.1,
+    "input_tokens": 457,
+    "cache_hit": false,
+    "says_5_to_7": true,
+    "says_12": false,
+    "text": "Yes, we ship to Canada and the US. Delivery takes 5 to 7 business days.",
+    "request_id": "0ebf79fac7804b959ccd6c8e6310a8c5"
+  },
+  "cache_off": {
+    "label": "staleness: same, X-Moss-Cache off",
+    "ms": 402.4,
+    "input_tokens": 457,
+    "cache_hit": false,
+    "says_5_to_7": true,
+    "says_12": false,
+    "text": "Yes, we ship to Canada. Delivery takes 5 to 7 business days.",
+    "request_id": "8ddb716263944021abd7ebccb5d127bd"
+  },
+  "stale": false,
+  "doc4_restored": "Do you ship to Canada? Yes, we ship to Canada and the US. Delivery takes 5 to 7 business days."
+}

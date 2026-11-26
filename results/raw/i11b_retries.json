@@ -1,0 +1,100 @@
+{
+  "rows": [
+    {
+      "case": "key only",
+      "via": "httpx",
+      "try": 1,
+      "http": 401,
+      "body": {
+        "message": "Send Bearer project_id:project_key",
+        "type": "authentication_error",
+        "code": "authentication_error",
+        "request_id": "1dabc9eaeefd4127b5ecdf1a913e9ef4"
+      }
+    },
+    {
+      "case": "key only",
+      "via": "httpx",
+      "try": 2,
+      "http": 401,
+      "body": {
+        "message": "Send Bearer project_id:project_key",
+        "type": "authentication_error",
+        "code": "authentication_error",
+        "request_id": "69dbd1777cc7422193fe0b6e48b79dee"
+      }
+    },
+    {
+      "case": "key only",
+      "via": "httpx",
+      "try": 3,
+      "http": 401,
+      "body": {
+        "message": "Send Bearer project_id:project_key",
+        "type": "authentication_error",
+        "code": "authentication_error",
+        "request_id": "de80174934734900b0f7d951c45cefdb"
+      }
+    },
+    {
+      "case": "key only",
+      "via": "httpx",
+      "try": 4,
+      "http": 401,
+      "body": {
+        "message": "Send Bearer project_id:project_key",
+        "type": "authentication_error",
+        "code": "authentication_error",
+        "request_id": "02b468266af94b2a8f9b461834ec46b7"
+      }
+    },
+    {
+      "case": "key only",
+      "via": "httpx",
+      "try": 5,
+      "http": 401,
+      "body": {
+        "message": "Send Bearer project_id:project_key",
+        "type": "authentication_error",
+        "code": "authentication_error",
+        "request_id": "3e1abb45715443858632529da28f227f"
+      }
+    },
+    {
+      "case": "auth: key only, curl",
+      "via": "curl",
+      "http": "401",
+      "exit": 0,
+      "body": "{\"error\":{\"message\":\"Send Bearer project_id:project_key\",\"type\":\"authentication_error\",\"code\":\"authentication_error\",\"request_id\":\"7174153e72744752b5b9db72c369076a\"}}",
+      "attempt": 1
+    },
+    {
+      "case": "auth: key only, curl",
+      "via": "curl",
+      "http": "401",
+      "exit": 0,
+      "body": "{\"error\":{\"message\":\"Send Bearer project_id:project_key\",\"type\":\"authentication_error\",\"code\":\"authentication_error\",\"request_id\":\"7dd157400a8e4b7c808d9f63c3edd34b\"}}",
+      "attempt": 2
+    },
+    {
+      "case": "auth: key only, curl",
+      "via": "curl",
+      "http": "401",
+      "exit": 0,
+      "body": "{\"error\":{\"message\":\"Send Bearer project_id:project_key\",\"type\":\"authentication_error\",\"code\":\"authentication_error\",\"request_id\":\"33275f3e3cf0448a98ee3308f55b0b4a\"}}",
+      "attempt": 3
+    },
+    {
+      "case": "auth: 'Bearer ' empty, curl",
+      "via": "curl",
+      "http": "401",
+      "exit": 0,
+      "body": "{\"error\":{\"message\":\"Missing bearer token\",\"type\":\"authentication_error\",\"code\":\"authentication_error\",\"request_id\":\"559b9acac71d412c9abdef1217e3f42b\"}}"
+    },
+    {
+      "case": "33 real index names",
+      "http": 200,
+      "body": null
+    }
+  ]
+}

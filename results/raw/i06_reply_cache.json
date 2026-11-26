@@ -1,0 +1,132 @@
+{
+  "rows": [
+    {
+      "label": "1.identical #1 (no index)",
+      "status": 200,
+      "ms": 720.6,
+      "input_tokens": 147,
+      "output_tokens": 20,
+      "cache_hit": false,
+      "retrieve_ms": "0.0",
+      "request_id": "367d4337642943d89ed88c7c87194117",
+      "text": "You have **30 days** from the date you receive your item to initiate a return."
+    },
+    {
+      "label": "1.identical #2 (no index)",
+      "status": 200,
+      "ms": 120.3,
+      "input_tokens": 0,
+      "output_tokens": 19,
+      "cache_hit": true,
+      "retrieve_ms": "0.0",
+      "request_id": "f4c5afb2f87f4f99aed8068feb73a407",
+      "text": "You have **30 days** from the date you receive your item to initiate a return."
+    },
+    {
+      "label": "1.identical #3 (no index)",
+      "status": 200,
+      "ms": 183.7,
+      "input_tokens": 0,
+      "output_tokens": 19,
+      "cache_hit": true,
+      "retrieve_ms": "0.0",
+      "request_id": "4054dbd857c644948d15e70270ea0158",
+      "text": "You have **30 days** from the date you receive your item to initiate a return."
+    },
+    {
+      "label": "2.identical, X-Moss-Cache: off",
+      "status": 200,
+      "ms": 838.2,
+      "input_tokens": 147,
+      "output_tokens": 75,
+      "cache_hit": false,
+      "retrieve_ms": "0.0",
+      "request_id": "8dfcfcf49b414ce3a0ebb2369b7ee87e",
+      "text": "Most items at Larkspur Outfitters can be returned within **30 days** of the purchase date.\n\nPlease note that some items, such as final sale merchandise or specialized gear, may have different return p"
+    },
+    {
+      "label": "3a.with index (fills cache)",
+      "status": 200,
+      "ms": 396.9,
+      "input_tokens": 474,
+      "output_tokens": 20,
+      "cache_hit": false,
+      "retrieve_ms": "9.1",
+      "request_id": "0b8ff584915e446eb72a59fc5a57b82b",
+      "text": "Express shipping costs $19 and arrives in 2 business days within the contiguous United States."
+    },
+    {
+      "label": "3a'.with index again (expect hit)",
+      "status": 200,
+      "ms": 186.2,
+      "input_tokens": 0,
+      "output_tokens": 23,
+      "cache_hit": true,
+      "retrieve_ms": "0.0",
+      "request_id": "d0ea42447cef4d709f9d5e25db9dcdc8",
+      "text": "Express shipping costs $19 and arrives in 2 business days within the contiguous United States."
+    },
+    {
+      "label": "3b.same body, NO index",
+      "status": 200,
+      "ms": 527.0,
+      "input_tokens": 143,
+      "output_tokens": 48,
+      "cache_hit": false,
+      "retrieve_ms": "0.0",
+      "request_id": "944d5838d9b74398a39c5eb483bf0f65",
+      "text": "I don't have the current express shipping cost in my available information.\n\nFor the most accurate and up-to-date shipping rates, please check the checkout page on the Larkspur Outfitters website or c"
+    },
+    {
+      "label": "3c.same body, index + Retrieve: off",
+      "status": 200,
+      "ms": 959.8,
+      "input_tokens": 143,
+      "output_tokens": 67,
+      "cache_hit": false,
+      "retrieve_ms": "0.0",
+      "request_id": "842474b511d0434ea215da59c1d769c3",
+      "text": "Hello! I\u2019m the support agent for Larkspur Outfitters.\n\nExpress shipping typically costs **$19.95** for standard express delivery within the United States.\n\nIf you have an order number or need informat"
+    },
+    {
+      "label": "3d.same body, haiku",
+      "status": 200,
+      "ms": 1008.6,
+      "input_tokens": 324,
+      "output_tokens": 31,
+      "cache_hit": false,
+      "retrieve_ms": "8.1",
+      "request_id": "27dc6768b4a84363af4c74dea6b853ea",
+      "text": "Express shipping costs $19 and arrives in 2 business days within the contiguous United States."
+    },
+    {
+      "label": "3e.instructions changed by one word",
+      "status": 200,
+      "ms": 310.1,
+      "input_tokens": 474,
+      "output_tokens": 8,
+      "cache_hit": false,
+      "retrieve_ms": "7.8",
+      "request_id": "fd7c178b3aff48c1a55e85cad9bbd41a",
+      "text": "Express shipping costs $19."
+    }
+  ],
+  "staleness": {
+    "add_docs": "ok"
+  },
+  "repeat_latency_ms": {
+    "first": 720.6,
+    "repeats": [
+      120.3,
+      183.7
+    ]
+  },
+  "verdicts": {
+    "repeats_zero_prompt_tokens": true,
+    "cache_off_bypasses": true,
+    "no_index_reused_grounded_reply": false,
+    "retrieve_off_reused_grounded_reply": false,
+    "other_model_hit": false,
+    "changed_instructions_hit": false
+  }
+}
