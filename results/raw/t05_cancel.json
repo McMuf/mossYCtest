@@ -1,0 +1,55 @@
+{
+  "running": {
+    "id": "task_86d1fe881d0844b5a32e68b0ad0a32e6",
+    "status_before": "running",
+    "cost_before": {
+      "model_usd": 0.0,
+      "total_usd": 0.0,
+      "browser_usd": null,
+      "traffic_usd": null
+    },
+    "cancel1": {
+      "http": 200,
+      "status": "running",
+      "cancel_requested": true
+    },
+    "cancel2_immediate": {
+      "http": 200,
+      "status": "running",
+      "cancel_requested": true
+    },
+    "seconds_until_cancelled": 9.86,
+    "final_status": "cancelled",
+    "final_error": null,
+    "final_cost": {
+      "model_usd": 0.007301,
+      "total_usd": 0.007634,
+      "browser_usd": 0.0003333333333333333,
+      "traffic_usd": null
+    },
+    "result_after_cancel": {},
+    "cancel3_after_end": {
+      "http": 200,
+      "status": "cancelled"
+    }
+  },
+  "finished": {
+    "id": "task_ad0dc97c3d0943a7846fa0aef067c691",
+    "http": 200,
+    "status_before": "completed",
+    "status_after": "completed",
+    "cancel_requested_after": false,
+    "unchanged": true
+  },
+  "unknown_id": {
+    "http": 404,
+    "body": {
+      "error": {
+        "message": "No task with this id in this project",
+        "type": "not_found_error",
+        "code": "not_found_error",
+        "request_id": "92ef6a6ee2e245d49948b8fa6e7c73eb"
+      }
+    }
+  }
+}

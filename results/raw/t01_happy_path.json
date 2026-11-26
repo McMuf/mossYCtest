@@ -1,0 +1,84 @@
+{
+  "access": "ok (202)",
+  "create_echo": {
+    "status": "queued",
+    "model": "moss-balanced",
+    "limits": {
+      "max_cost_usd": 0.1,
+      "max_runtime_seconds": 300
+    },
+    "effort": "medium",
+    "environment": {
+      "type": "browser"
+    }
+  },
+  "timeline": [
+    {
+      "t": 0.14,
+      "status": "running"
+    },
+    {
+      "t": 19.29,
+      "status": "completed"
+    }
+  ],
+  "durations": {
+    "running": 19.15,
+    "observed_total": 19.29,
+    "server": {
+      "created_at": "2026-11-26T19:02:25.738803+00:00",
+      "started_at": "2026-11-26T19:02:25.750635+00:00",
+      "finished_at": "2026-11-26T19:02:44.509409+00:00"
+    }
+  },
+  "summary": {
+    "id": "task_ad0dc97c3d0943a7846fa0aef067c691",
+    "status": "completed",
+    "model": "moss-balanced",
+    "error": null,
+    "output_text": "The page title is **\u201cExample Domain\u201d** at [example.com](https://example.com/). The current page has no visible heading or HTML heading elements.",
+    "output": null,
+    "verification": {
+      "method": "agent_reported",
+      "passed": null
+    },
+    "cost": {
+      "model_usd": 0.0595,
+      "total_usd": 0.059833,
+      "browser_usd": 0.0003333333333333333,
+      "traffic_usd": null
+    },
+    "cost_usd": 0.0595,
+    "steps": 4,
+    "model_calls": 5,
+    "browser_seconds": 18,
+    "limits": {
+      "max_cost_usd": 0.1,
+      "max_runtime_seconds": 300
+    },
+    "cancel_requested": false,
+    "trace_available": true,
+    "live_url": null,
+    "created_at": "2026-11-26T19:02:25.738803+00:00",
+    "started_at": "2026-11-26T19:02:25.750635+00:00",
+    "finished_at": "2026-11-26T19:02:44.509409+00:00"
+  },
+  "usage_full": {
+    "cost": {
+      "model_usd": 0.0595,
+      "total_usd": 0.059833,
+      "browser_usd": 0.0003333333333333333,
+      "traffic_usd": null
+    },
+    "steps": 4,
+    "cost_usd": 0.0595,
+    "model_calls": 5,
+    "input_tokens": 46323,
+    "output_tokens": 420,
+    "browser_minutes": 0.3,
+    "browser_seconds": 18,
+    "browser_traffic_mb": null,
+    "cached_input_tokens": 28780
+  },
+  "correct": true
+}

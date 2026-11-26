@@ -405,5 +405,115 @@
       "sdk_requests": 0,
       "cost_note": "estimated"
     }
+  },
+  "tasks_page": {
+    "tasks#01": {
+      "lang": "bash",
+      "rc": 0,
+      "seconds": 0.6,
+      "ok": true,
+      "stdout": "{\"id\":\"task_866e2cb5089949278312110b89a78025\",\"object\":\"task\",\"status\":\"queued\",\"title\":null,\"goal\":\"Find the opening hours of the city library.\",\"environment\":{\"type\":\"browser\"},\"output_schema\":null,\"limits\":{\"max_cost_usd\":0.25,\"max_runtime_seconds\":300},\"model\":\"moss-balanced\",\"effort\":\"medium\",\"metadata\":null,\"byok\":false,\"result\":null,\"verification\":null,\"usage\":null,\"error\":null,\"trace_available\":false,\"video_available\":false,\"video_state\":null,\"live_url\":null,\"cancel_requested\":false,\"created_at\":\"2026-11-26T19:10:44.250285+00:00\",\"started_at\":null,\"finished_at\":null,\"files_expire_at\":null,\"zero_data_retention\":false,\"content_expires_at\":null,\"content_deleted_at\":null,\"webhook\":null}",
+      "edit": "limits 600s/$2 -> 300s/$0.25 (budget)",
+      "final": {
+        "id": "task_866e2cb5089949278312110b89a78025",
+        "status": "completed",
+        "model": "moss-balanced",
+        "error": null,
+        "output_text": "Which city\u2019s library do you mean? Please include the branch name if there\u2019s more than one.",
+        "output": null,
+        "verification": {
+          "method": "agent_reported",
+          "passed": null
+        },
+        "cost": {
+          "model_usd": 0.043787,
+          "total_usd": 0.04412,
+          "browser_usd": 0.0003333333333333333,
+          "traffic_usd": null
+        },
+        "cost_usd": 0.043787,
+        "steps": 3,
+        "model_calls": 4,
+        "browser_seconds": 14,
+        "limits": {
+          "max_cost_usd": 0.25,
+          "max_runtime_seconds": 300
+        },
+        "cancel_requested": false,
+        "trace_available": true,
+        "live_url": null,
+        "created_at": "2026-11-26T19:10:44.250285+00:00",
+        "started_at": "2026-11-26T19:10:44.262668+00:00",
+        "finished_at": "2026-11-26T19:10:58.693204+00:00"
+      }
+    },
+    "tasks#04": {
+      "lang": "bash",
+      "rc": 0,
+      "seconds": 0.2,
+      "ok": true,
+      "stdout": "{\"id\":\"task_866e2cb5089949278312110b89a78025\",\"object\":\"task\",\"status\":\"completed\",\"title\":\"Find city library opening hours\",\"goal\":\"Find the opening hours of the city library.\",\"environment\":{\"type\":\"browser\"},\"output_schema\":null,\"limits\":{\"max_cost_usd\":0.25,\"max_runtime_seconds\":300},\"model\":\"moss-balanced\",\"effort\":\"medium\",\"metadata\":null,\"byok\":false,\"result\":{\"output\":null,\"output_text\":\"Which city\u2019s library do you mean? Please include the branch name if there\u2019s more than one.\"},\"verification\":{\"method\":\"agent_reported\",\"passed\":null},\"usage\":{\"cost\":{\"model_usd\":0.043787,\"total_usd\":0.04412,\"browser_usd\":0.0003333333333333333,\"traffic_usd\":null},\"steps\":3,\"cost_usd\":0.043787,\"model_calls\":4,\"input_tokens\":29523,\"output_tokens\":243,\"browser_minutes\":0.23,\"browser_seconds\":14,\"browser_traffic_mb\":null,\"cached_input_tokens\":16000},\"error\":null,\"trace_available\":true,\"video_available\":true,\"video_state\":\"ready\",\"live_url\":null,\"cancel_requested\":false,\"created_at\":\"2026-11-26T19:10:44.250285+00:00\",\"started_at\":\"2026-11-26T19:10:44.262668+00:00\",\"finished_at\":\"2026-11-26T19:10:58.693204+00:00\",\"files_expire_at\":\"2026-12-03T19:10:58.693204+00:00\",\"zero_data_retention\":false,\"content_expires_at\":null,\"content_deleted_at\":null,\"webhook\":null}",
+      "edit": "none (TASK_ID set as the docs instruct)"
+    },
+    "tasks#07": {
+      "lang": "bash",
+      "rc": 0,
+      "seconds": 0.2,
+      "ok": true,
+      "stdout": "{\"object\":\"list\",\"data\":[]}",
+      "edit": "none (TASK_ID set as the docs instruct)"
+    },
+    "tasks#02": {
+      "lang": "python",
+      "rc": 0,
+      "seconds": 13.3,
+      "ok": true,
+      "stdout": "Which city or library branch do you mean?\n",
+      "stderr": "",
+      "edit": "limits (budget)"
+    },
+    "tasks#03": {
+      "lang": "typescript",
+      "rc": 0,
+      "seconds": 13.9,
+      "ok": true,
+      "stdout": "completed Which city or library do you mean? Please share its name or location so I can find the correct opening hours.\n",
+      "stderr": "",
+      "edit": "limits (budget)"
+    },
+    "sdk_tasks": [
+      {
+        "id": "task_4c427d94db1e4fcdb36efa4a57182b74",
+        "status": "completed",
+        "model": "moss-balanced",
+        "error": null,
+        "output_text": "Which city or library branch do you mean?",
+        "output": null,
+        "verification": {
+          "method": "agent_reported",
+          "passed": null
+        },
+        "cost": {
+          "model_usd": 0.043994,
+          "total_usd": 0.044327,
+          "browser_usd": 0.0003333333333333333,
+          "traffic_usd": null
+        },
+        "cost_usd": 0.043994,
+        "steps": 3,
+        "model_calls": 4,
+        "browser_seconds": 12,
+        "limits": {
+          "max_cost_usd": 0.25,
+          "max_runtime_seconds": 300
+        },
+        "cancel_requested": false,
+        "trace_available": true,
+        "live_url": null,
+        "created_at": "2026-11-26T19:11:01.517537+00:00",
+        "started_at": "2026-11-26T19:11:01.531914+00:00",
+        "finished_at": "2026-11-26T19:11:13.846556+00:00"
+      }
+    ]
   }
 }

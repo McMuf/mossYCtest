@@ -1,0 +1,553 @@
+{
+  "rows": [
+    {
+      "model": "moss-fast",
+      "task": "a",
+      "task_name": "Wikipedia fact lookup",
+      "tag": "run1",
+      "id": "task_29c67eb06152429fb06c7940f506e744",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "expects 14,574",
+      "wall_s": 17.4,
+      "run_s": 17.4,
+      "queue_s": 0.0,
+      "cost": {
+        "model_usd": 0.004631,
+        "total_usd": 0.004964,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.004964,
+      "steps": 4,
+      "output_text": "14,574",
+      "files": null,
+      "csv_text": null,
+      "timeline": [
+        {
+          "t": 0.06,
+          "status": "running"
+        },
+        {
+          "t": 19.5,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-fast",
+      "task": "b",
+      "task_name": "Two-step GitHub lookup",
+      "tag": "run1",
+      "id": "task_00617b207a13435aa73cefd8174976da",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "expects v2.34.2, 2026-05-14",
+      "wall_s": 26.0,
+      "run_s": 26.0,
+      "queue_s": 0.0,
+      "cost": {
+        "model_usd": 0.005772,
+        "total_usd": 0.006105,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.006105,
+      "steps": 3,
+      "output_text": "v2.34.2, 2026-05-14",
+      "files": null,
+      "csv_text": null,
+      "timeline": [
+        {
+          "t": 0.11,
+          "status": "running"
+        },
+        {
+          "t": 29.03,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-fast",
+      "task": "c",
+      "task_name": "Form fill",
+      "tag": "run1",
+      "id": "task_ccf027fb1b964b8b854dc4cf39a972be",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "all 7 fields echoed",
+      "wall_s": 38.7,
+      "run_s": 38.7,
+      "queue_s": 0.0,
+      "cost": {
+        "model_usd": 0.009028,
+        "total_usd": 0.009361,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.009361,
+      "steps": 5,
+      "output_text": "```json\n{\n  \"comments\": \"Ring twice\",\n  \"custemail\": \"tester@example.com\",\n  \"custname\": \"Moss Tester\",\n  \"custtel\": \"555-0100\",\n  \"delivery\": \"19:30\",\n  \"size\": \"medium\",\n  \"topping\": [\n    \"bacon\",\n    \"onion\"\n  ]\n}\n```",
+      "files": null,
+      "csv_text": null,
+      "timeline": [
+        {
+          "t": 0.14,
+          "status": "running"
+        },
+        {
+          "t": 39.0,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-fast",
+      "task": "d",
+      "task_name": "Paginated count",
+      "tag": "run1",
+      "id": "task_43d4de8bd0c8434cb1fa8f37d34a8477",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "expects 14, first number in answer: ['14']",
+      "wall_s": 22.3,
+      "run_s": 22.3,
+      "queue_s": 0.0,
+      "cost": {
+        "model_usd": 0.004758,
+        "total_usd": 0.005091,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.005091,
+      "steps": 5,
+      "output_text": "14",
+      "files": null,
+      "csv_text": null,
+      "timeline": [
+        {
+          "t": 0.12,
+          "status": "running"
+        },
+        {
+          "t": 22.53,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-fast",
+      "task": "e",
+      "task_name": "Write CSV file",
+      "tag": "run1",
+      "id": "task_8b7bd67a1c5b4f36b69f4541a4002480",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "csv rows: [['name', 'order_from_sun'], ['Mercury', '1'], ['Venus', '2'], ['Earth', '3'], ['Mars', '4']]",
+      "wall_s": 15.5,
+      "run_s": 15.4,
+      "queue_s": 0.0,
+      "cost": {
+        "model_usd": 0.006281,
+        "total_usd": 0.006614,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.006614,
+      "steps": 2,
+      "output_text": "done",
+      "files": {
+        "object": "list",
+        "data": [
+          {
+            "path": "outputs/planets.csv",
+            "bytes": 53
+          }
+        ]
+      },
+      "csv_text": "name,order_from_sun\nMercury,1\nVenus,2\nEarth,3\nMars,4\n",
+      "timeline": [
+        {
+          "t": 0.14,
+          "status": "running"
+        },
+        {
+          "t": 16.4,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-balanced",
+      "task": "a",
+      "task_name": "Wikipedia fact lookup",
+      "tag": "run1",
+      "id": "task_fdd6dae5f24b40c1bc75407942bd5f61",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "expects 14,574",
+      "wall_s": 15.3,
+      "run_s": 15.3,
+      "queue_s": 0.0,
+      "cost": {
+        "model_usd": 0.045331,
+        "total_usd": 0.045664,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.045664,
+      "steps": 3,
+      "output_text": "14,574",
+      "files": null,
+      "csv_text": null,
+      "timeline": [
+        {
+          "t": 0.32,
+          "status": "running"
+        },
+        {
+          "t": 16.6,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-balanced",
+      "task": "b",
+      "task_name": "Two-step GitHub lookup",
+      "tag": "run1",
+      "id": "task_485129352a2c4dfeb266b3708475c7ae",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "expects v2.34.2, 2026-05-14",
+      "wall_s": 20.1,
+      "run_s": 20.1,
+      "queue_s": 0.1,
+      "cost": {
+        "model_usd": 0.055655,
+        "total_usd": 0.055988,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.055988,
+      "steps": 4,
+      "output_text": "[v2.34.2](https://github.com/psf/requests/releases/tag/v2.34.2), 2026-05-14",
+      "files": null,
+      "csv_text": null,
+      "timeline": [
+        {
+          "t": 0.26,
+          "status": "running"
+        },
+        {
+          "t": 19.76,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-balanced",
+      "task": "c",
+      "task_name": "Form fill",
+      "tag": "run1",
+      "id": "task_a8eba96a265c4871815666cc0b0abb3b",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "all 7 fields echoed",
+      "wall_s": 46.7,
+      "run_s": 46.6,
+      "queue_s": 0.1,
+      "cost": {
+        "model_usd": 0.068863,
+        "total_usd": 0.069196,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.069196,
+      "steps": 7,
+      "output_text": "Submitted successfully. The server at [https://httpbin.org/post](https://httpbin.org/post) returned this `form` object:\n\n```json\n{\n  \"comments\": \"Ring twice\",\n  \"custemail\": \"tester@example.com\",\n  \"custname\": \"Moss Tester\",\n  \"custtel\": \"555-0100\",\n  \"delivery\": \"19:30\",\n  \"size\": \"medium\",\n  \"topping\": [\n    \"bacon\",\n    \"onion\"\n  ]\n}\n```\n\nAn initial automation attempt timed out before submission. Retrying with the page\u2019s submit button succeeded, and the returned JSON confirmed the values above.",
+      "files": null,
+      "csv_text": null,
+      "timeline": [
+        {
+          "t": 0.26,
+          "status": "running"
+        },
+        {
+          "t": 49.3,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-balanced",
+      "task": "d",
+      "task_name": "Paginated count",
+      "tag": "run1",
+      "id": "task_9ff344797eb8445a898da3757f4bb03e",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "expects 14, first number in answer: ['14']",
+      "wall_s": 24.8,
+      "run_s": 24.7,
+      "queue_s": 0.1,
+      "cost": {
+        "model_usd": 0.059079,
+        "total_usd": 0.059412,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.059412,
+      "steps": 4,
+      "output_text": "14",
+      "files": null,
+      "csv_text": null,
+      "timeline": [
+        {
+          "t": 0.26,
+          "status": "running"
+        },
+        {
+          "t": 26.69,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-balanced",
+      "task": "e",
+      "task_name": "Write CSV file",
+      "tag": "run1",
+      "id": "task_2235333a2ba34a4cb3ddbff23e4d8859",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "csv rows: [['name', 'order_from_sun'], ['Mercury', '1'], ['Venus', '2'], ['Earth', '3'], ['Mars', '4']]",
+      "wall_s": 13.8,
+      "run_s": 13.7,
+      "queue_s": 0.0,
+      "cost": {
+        "model_usd": 0.033844,
+        "total_usd": 0.034177,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.034177,
+      "steps": 3,
+      "output_text": "done",
+      "files": {
+        "object": "list",
+        "data": [
+          {
+            "path": "outputs/planets.csv",
+            "bytes": 53
+          }
+        ]
+      },
+      "csv_text": "name,order_from_sun\nMercury,1\nVenus,2\nEarth,3\nMars,4\n",
+      "timeline": [
+        {
+          "t": 0.26,
+          "status": "running"
+        },
+        {
+          "t": 16.6,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-advanced",
+      "task": "a",
+      "task_name": "Wikipedia fact lookup",
+      "tag": "run1",
+      "id": "task_972e53fbe8b541c786840e75e3b69c88",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "expects 14,574",
+      "wall_s": 14.4,
+      "run_s": 14.4,
+      "queue_s": 0.0,
+      "cost": {
+        "model_usd": 0.045117,
+        "total_usd": 0.04545,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.04545,
+      "steps": 3,
+      "output_text": "14,574",
+      "files": null,
+      "csv_text": null,
+      "timeline": [
+        {
+          "t": 0.23,
+          "status": "running"
+        },
+        {
+          "t": 16.55,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-advanced",
+      "task": "b",
+      "task_name": "Two-step GitHub lookup",
+      "tag": "run1",
+      "id": "task_20e68513ec264c0a8e0ff05fabe32e27",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "expects v2.34.2, 2026-05-14",
+      "wall_s": 29.2,
+      "run_s": 29.2,
+      "queue_s": 0.0,
+      "cost": {
+        "model_usd": 0.062053,
+        "total_usd": 0.062386,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.062386,
+      "steps": 6,
+      "output_text": "[v2.34.2](https://github.com/psf/requests/releases/tag/v2.34.2), 2026-05-14",
+      "files": null,
+      "csv_text": null,
+      "timeline": [
+        {
+          "t": 0.24,
+          "status": "running"
+        },
+        {
+          "t": 29.37,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-advanced",
+      "task": "c",
+      "task_name": "Form fill",
+      "tag": "run1",
+      "id": "task_7ac858f137c14dbdb36f03350bfe24eb",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "all 7 fields echoed",
+      "wall_s": 43.3,
+      "run_s": 43.2,
+      "queue_s": 0.0,
+      "cost": {
+        "model_usd": 0.068601,
+        "total_usd": 0.068934,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.068934,
+      "steps": 7,
+      "output_text": "Submitted successfully to [httpbin.org/post](https://httpbin.org/post). The server returned this `form` object:\n\n```json\n{\n  \"comments\": \"Ring twice\",\n  \"custemail\": \"tester@example.com\",\n  \"custname\": \"Moss Tester\",\n  \"custtel\": \"555-0100\",\n  \"delivery\": \"19:30\",\n  \"size\": \"medium\",\n  \"topping\": [\n    \"bacon\",\n    \"onion\"\n  ]\n}\n```\n\nThe initial submission attempt timed out; retrying with the correct submit button succeeded.",
+      "files": null,
+      "csv_text": null,
+      "timeline": [
+        {
+          "t": 0.59,
+          "status": "running"
+        },
+        {
+          "t": 46.11,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-advanced",
+      "task": "d",
+      "task_name": "Paginated count",
+      "tag": "run1",
+      "id": "task_70c13b40ac2e40a4ac57d773bcfeca81",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "expects 14, first number in answer: ['14']",
+      "wall_s": 20.8,
+      "run_s": 20.8,
+      "queue_s": 0.0,
+      "cost": {
+        "model_usd": 0.059755,
+        "total_usd": 0.060088,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.060088,
+      "steps": 5,
+      "output_text": "14",
+      "files": null,
+      "csv_text": null,
+      "timeline": [
+        {
+          "t": 0.19,
+          "status": "running"
+        },
+        {
+          "t": 23.02,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "model": "moss-advanced",
+      "task": "e",
+      "task_name": "Write CSV file",
+      "tag": "run1",
+      "id": "task_ca62a323bd494f8294068c58836e1f9d",
+      "status": "completed",
+      "error": null,
+      "correct": true,
+      "grade_note": "csv rows: [['name', 'order_from_sun'], ['Mercury', '1'], ['Venus', '2'], ['Earth', '3'], ['Mars', '4']]",
+      "wall_s": 12.1,
+      "run_s": 12.1,
+      "queue_s": 0.0,
+      "cost": {
+        "model_usd": 0.034506,
+        "total_usd": 0.034839,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.034839,
+      "steps": 3,
+      "output_text": "done",
+      "files": {
+        "object": "list",
+        "data": [
+          {
+            "path": "outputs/planets.csv",
+            "bytes": 53
+          }
+        ]
+      },
+      "csv_text": "name,order_from_sun\nMercury,1\nVenus,2\nEarth,3\nMars,4\n",
+      "timeline": [
+        {
+          "t": 0.19,
+          "status": "running"
+        },
+        {
+          "t": 13.44,
+          "status": "completed"
+        }
+      ]
+    }
+  ]
+}

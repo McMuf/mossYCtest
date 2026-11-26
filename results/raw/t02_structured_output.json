@@ -1,0 +1,93 @@
+{
+  "results": [
+    {
+      "case": "satisfiable",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "elevation_m": {
+            "type": "number"
+          },
+          "first_ascent_year": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "name",
+          "elevation_m",
+          "first_ascent_year"
+        ]
+      },
+      "status": "completed",
+      "verification": {
+        "method": "output_schema",
+        "passed": true
+      },
+      "output": {
+        "name": "Mount Everest",
+        "elevation_m": 8848.86,
+        "first_ascent_year": 1953
+      },
+      "output_text": "{\"name\":\"Mount Everest\",\"elevation_m\":8848.86,\"first_ascent_year\":1953}",
+      "error": null,
+      "cost": {
+        "model_usd": 0.008393,
+        "total_usd": 0.008726,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "id": "task_fdd53b45922d435e933ce58b83fc5570"
+    },
+    {
+      "case": "unsatisfiable",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "continent": {
+            "type": "string",
+            "enum": [
+              "Europe",
+              "Africa"
+            ]
+          },
+          "ceo_name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "continent",
+          "ceo_name"
+        ]
+      },
+      "status": "completed",
+      "verification": {
+        "method": "output_schema",
+        "passed": false,
+        "problems": [
+          "$.continent: not one of the allowed values"
+        ]
+      },
+      "output": {
+        "name": "Mount Everest",
+        "ceo_name": "Not applicable (a mountain has no CEO)",
+        "continent": "Asia"
+      },
+      "output_text": "{\"name\":\"Mount Everest\",\"continent\":\"Asia\",\"ceo_name\":\"Not applicable (a mountain has no CEO)\"}",
+      "error": null,
+      "cost": {
+        "model_usd": 0.02166,
+        "total_usd": 0.021993,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "id": "task_7daf0bc1a9ae485884e9722f316f6bab"
+    }
+  ]
+}

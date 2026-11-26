@@ -1,0 +1,370 @@
+{
+  "creates": [
+    {
+      "n": 1,
+      "http": 202,
+      "id": "task_59871be8877a4bcfa6228a46741c8827",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 0.148
+    },
+    {
+      "n": 2,
+      "http": 202,
+      "id": "task_0f3fef866896479b8b429a0a8bd3962b",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 0.217
+    },
+    {
+      "n": 3,
+      "http": 202,
+      "id": "task_09716f1976644c5d93a9c79adfc18199",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 0.433
+    },
+    {
+      "n": 4,
+      "http": 202,
+      "id": "task_dac776b6f13a4934a7a30ee8fa1a989e",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 0.517
+    },
+    {
+      "n": 5,
+      "http": 202,
+      "id": "task_7ed39ca9867c41239cc45157e93f16c3",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 0.587
+    },
+    {
+      "n": 6,
+      "http": 202,
+      "id": "task_edc5025161d346e297126f53150a6c74",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 0.638
+    },
+    {
+      "n": 7,
+      "http": 202,
+      "id": "task_8648b9fc8db949a980dc281731e55063",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 0.733
+    },
+    {
+      "n": 8,
+      "http": 202,
+      "id": "task_311cfdf21537428c953b95a852710202",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 0.793
+    },
+    {
+      "n": 9,
+      "http": 202,
+      "id": "task_b325ff1dfc7949f1864c257c61b3fa52",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 0.883
+    },
+    {
+      "n": 10,
+      "http": 202,
+      "id": "task_28474bc4ea1843d09e290f02937b4744",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 0.971
+    },
+    {
+      "n": 11,
+      "http": 202,
+      "id": "task_93065c07e7904c3a94a6e6df8945d495",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 1.053
+    },
+    {
+      "n": 12,
+      "http": 202,
+      "id": "task_8aa2bcf40783407f9e7aed5c58a1c208",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 1.107
+    },
+    {
+      "n": 13,
+      "http": 202,
+      "id": "task_08250a4715694a6c9b5cd8580ffa9f73",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 1.159
+    },
+    {
+      "n": 14,
+      "http": 202,
+      "id": "task_64ca14c381f84017bb946e356f715a07",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 1.235
+    },
+    {
+      "n": 15,
+      "http": 202,
+      "id": "task_2058049cb53944b3a9fa3d19f4489c7e",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 1.307
+    },
+    {
+      "n": 16,
+      "http": 202,
+      "id": "task_03fc317c89ee41a99e0b84bc2c2ae224",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 1.383
+    },
+    {
+      "n": 17,
+      "http": 202,
+      "id": "task_b8d59f40ee0b44b0bd23d026170db0f0",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 1.485
+    },
+    {
+      "n": 18,
+      "http": 202,
+      "id": "task_c584010b32be43c092a1dd729fbe997b",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 1.592
+    },
+    {
+      "n": 19,
+      "http": 202,
+      "id": "task_1760166094ca471c8bac44bf1c8f265b",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 1.646
+    },
+    {
+      "n": 20,
+      "http": 202,
+      "id": "task_2caff1bbdca04c379df1f3bbda2c8f4d",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 1.736
+    },
+    {
+      "n": 21,
+      "http": 202,
+      "id": "task_7eb32d7432524d8c9d976bfe24147fc5",
+      "status": "queued",
+      "error": null,
+      "retry_after": null,
+      "t": 1.78
+    }
+  ],
+  "snapshot_counts": {
+    "running": 21
+  },
+  "queued_cancel": null,
+  "finals": [
+    {
+      "id": "task_59871be8877a4bcfa6228a46741c8827",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.005564,
+      "started_at": "2026-11-26T19:09:46.521922+00:00",
+      "finished_at": "2026-11-26T19:10:05.626792+00:00"
+    },
+    {
+      "id": "task_0f3fef866896479b8b429a0a8bd3962b",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.005688,
+      "started_at": "2026-11-26T19:09:46.589432+00:00",
+      "finished_at": "2026-11-26T19:10:05.510739+00:00"
+    },
+    {
+      "id": "task_09716f1976644c5d93a9c79adfc18199",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.005045,
+      "started_at": "2026-11-26T19:09:46.791596+00:00",
+      "finished_at": "2026-11-26T19:10:05.730573+00:00"
+    },
+    {
+      "id": "task_dac776b6f13a4934a7a30ee8fa1a989e",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.004329,
+      "started_at": "2026-11-26T19:09:46.889589+00:00",
+      "finished_at": "2026-11-26T19:10:05.991957+00:00"
+    },
+    {
+      "id": "task_7ed39ca9867c41239cc45157e93f16c3",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.004541,
+      "started_at": "2026-11-26T19:09:46.964901+00:00",
+      "finished_at": "2026-11-26T19:10:06.283414+00:00"
+    },
+    {
+      "id": "task_edc5025161d346e297126f53150a6c74",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.004684,
+      "started_at": "2026-11-26T19:09:47.035856+00:00",
+      "finished_at": "2026-11-26T19:10:05.900589+00:00"
+    },
+    {
+      "id": "task_8648b9fc8db949a980dc281731e55063",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.004513,
+      "started_at": "2026-11-26T19:09:47.085017+00:00",
+      "finished_at": "2026-11-26T19:10:06.074609+00:00"
+    },
+    {
+      "id": "task_311cfdf21537428c953b95a852710202",
+      "status": "completed",
+      "error": null,
+      "total_usd": 0.004794,
+      "started_at": "2026-11-26T19:09:47.163840+00:00",
+      "finished_at": "2026-11-26T19:10:06.128313+00:00"
+    },
+    {
+      "id": "task_b325ff1dfc7949f1864c257c61b3fa52",
+      "status": "completed",
+      "error": null,
+      "total_usd": 0.006302,
+      "started_at": "2026-11-26T19:09:47.238587+00:00",
+      "finished_at": "2026-11-26T19:10:02.913018+00:00"
+    },
+    {
+      "id": "task_28474bc4ea1843d09e290f02937b4744",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.004588,
+      "started_at": "2026-11-26T19:09:47.336677+00:00",
+      "finished_at": "2026-11-26T19:10:06.462982+00:00"
+    },
+    {
+      "id": "task_93065c07e7904c3a94a6e6df8945d495",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.004262,
+      "started_at": "2026-11-26T19:09:47.425773+00:00",
+      "finished_at": "2026-11-26T19:10:06.385638+00:00"
+    },
+    {
+      "id": "task_8aa2bcf40783407f9e7aed5c58a1c208",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.004445,
+      "started_at": "2026-11-26T19:09:47.475186+00:00",
+      "finished_at": "2026-11-26T19:10:06.689303+00:00"
+    },
+    {
+      "id": "task_08250a4715694a6c9b5cd8580ffa9f73",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.005629,
+      "started_at": "2026-11-26T19:09:47.549258+00:00",
+      "finished_at": "2026-11-26T19:10:06.463985+00:00"
+    },
+    {
+      "id": "task_64ca14c381f84017bb946e356f715a07",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.0032,
+      "started_at": "2026-11-26T19:09:47.632201+00:00",
+      "finished_at": "2026-11-26T19:10:06.487469+00:00"
+    },
+    {
+      "id": "task_2058049cb53944b3a9fa3d19f4489c7e",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.004576,
+      "started_at": "2026-11-26T19:09:47.703393+00:00",
+      "finished_at": "2026-11-26T19:10:06.862050+00:00"
+    },
+    {
+      "id": "task_03fc317c89ee41a99e0b84bc2c2ae224",
+      "status": "completed",
+      "error": null,
+      "total_usd": 0.004513,
+      "started_at": "2026-11-26T19:09:47.753588+00:00",
+      "finished_at": "2026-11-26T19:10:03.587997+00:00"
+    },
+    {
+      "id": "task_b8d59f40ee0b44b0bd23d026170db0f0",
+      "status": "completed",
+      "error": null,
+      "total_usd": 0.004772,
+      "started_at": "2026-11-26T19:09:47.850300+00:00",
+      "finished_at": "2026-11-26T19:10:06.047065+00:00"
+    },
+    {
+      "id": "task_c584010b32be43c092a1dd729fbe997b",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.004787,
+      "started_at": "2026-11-26T19:09:47.964954+00:00",
+      "finished_at": "2026-11-26T19:10:07.040861+00:00"
+    },
+    {
+      "id": "task_1760166094ca471c8bac44bf1c8f265b",
+      "status": "completed",
+      "error": null,
+      "total_usd": 0.004999,
+      "started_at": "2026-11-26T19:09:48.015875+00:00",
+      "finished_at": "2026-11-26T19:10:05.362227+00:00"
+    },
+    {
+      "id": "task_2caff1bbdca04c379df1f3bbda2c8f4d",
+      "status": "cancelled",
+      "error": null,
+      "total_usd": 0.005415,
+      "started_at": "2026-11-26T19:09:48.133347+00:00",
+      "finished_at": "2026-11-26T19:10:06.939214+00:00"
+    },
+    {
+      "id": "task_7eb32d7432524d8c9d976bfe24147fc5",
+      "status": "completed",
+      "error": null,
+      "total_usd": 0.006498,
+      "started_at": "2026-11-26T19:09:48.153786+00:00",
+      "finished_at": "2026-11-26T19:10:04.987584+00:00"
+    }
+  ],
+  "got_429": false,
+  "max_running_at_snapshot": 21,
+  "total_usd": 0.103144
+}

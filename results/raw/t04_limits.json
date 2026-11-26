@@ -1,0 +1,77 @@
+{
+  "results": [
+    {
+      "case": "runtime_60s",
+      "limits": {
+        "max_runtime_seconds": 60,
+        "max_cost_usd": 0.25
+      },
+      "model": "moss-fast",
+      "status": "failed",
+      "error": {
+        "code": "time_limit",
+        "message": "Stopped after 60 s"
+      },
+      "wall_s": 61.6,
+      "run_s": 61.6,
+      "cost": {
+        "model_usd": 0.012266,
+        "total_usd": 0.012599,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.012599,
+      "steps": 7,
+      "model_calls": 9,
+      "output_text": "",
+      "timeline": [
+        {
+          "t": 0.1,
+          "status": "running"
+        },
+        {
+          "t": 62.34,
+          "status": "failed"
+        }
+      ],
+      "id": "task_38ebd4d276f04705966630a2fa3c813f"
+    },
+    {
+      "case": "cost_0.01",
+      "limits": {
+        "max_runtime_seconds": 300,
+        "max_cost_usd": 0.01
+      },
+      "model": "moss-balanced",
+      "status": "failed",
+      "error": {
+        "code": "budget_exceeded",
+        "message": "Spent $0.02"
+      },
+      "wall_s": 7.9,
+      "run_s": 7.9,
+      "cost": {
+        "model_usd": 0.023991,
+        "total_usd": 0.024324,
+        "browser_usd": 0.0003333333333333333,
+        "traffic_usd": null
+      },
+      "total_usd": 0.024324,
+      "steps": 1,
+      "model_calls": 2,
+      "output_text": "",
+      "timeline": [
+        {
+          "t": 0.07,
+          "status": "running"
+        },
+        {
+          "t": 8.93,
+          "status": "failed"
+        }
+      ],
+      "id": "task_3012c358e7fc47c88f742fa7cb1df34b",
+      "overshoot_x": 2.4
+    }
+  ]
+}
