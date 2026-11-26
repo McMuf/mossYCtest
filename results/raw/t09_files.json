@@ -1,0 +1,74 @@
+{
+  "task_id": "task_be6b6ccc71834cbfb722de42ded3c719",
+  "while_running": {
+    "files_http": 409,
+    "files_body": {
+      "error": {
+        "message": "The task's files are served once it has finished",
+        "type": "invalid_request_error",
+        "code": "task_not_finished",
+        "request_id": "e0571d34632b4095b4024f3072d6abf6"
+      }
+    },
+    "file_http": 409,
+    "trace_http": 404,
+    "trace_body": {
+      "error": {
+        "message": "This task has no trace (yet)",
+        "type": "not_found_error",
+        "code": "not_found_error",
+        "request_id": "69d7b8f00b7f4b7793184ef5797b406d"
+      }
+    }
+  },
+  "after_finish": {
+    "files_http": 200,
+    "paths": [
+      "screenshots/agent/ses_de6a9c87cffeC0Bq4soz3IjIZT-1795721445498-000.png",
+      "screenshots/runner/00001-step-7.png",
+      "screenshots/runner/00002-step-9.png"
+    ],
+    "screenshot": "screenshots/agent/ses_de6a9c87cffeC0Bq4soz3IjIZT-1795721445498-000.png",
+    "screenshot_http": 200,
+    "screenshot_type": "image/png",
+    "trace_http": 200,
+    "trace_keys": [
+      "final_result",
+      "screenshots",
+      "steps",
+      "timeline",
+      "video"
+    ],
+    "video_path_from_trace": null,
+    "video_in_file_list": null,
+    "video_http": null,
+    "video_type": null,
+    "video_bytes": null
+  },
+  "traversal_probes": {
+    "../x": {
+      "http": 404,
+      "body": "{\"detail\":\"Not Found\"}"
+    },
+    "..%2F..%2Fetc%2Fpasswd": {
+      "http": 404,
+      "body": "{\"error\":{\"message\":\"No such file for this task\",\"type\":\"not_found_error\",\"code\":\"not_found_error\",\"request_id\":\"b3b70c33b9094a7a891e43c161f26d95\"}}"
+    },
+    "%2e%2e/%2e%2e/x": {
+      "http": 302,
+      "body": ""
+    },
+    "/etc/passwd": {
+      "http": 404,
+      "body": "{\"error\":{\"message\":\"No such file for this task\",\"type\":\"not_found_error\",\"code\":\"not_found_error\",\"request_id\":\"39e4882cb55e44fc80b83928b4b4b7b8\"}}"
+    },
+    "screenshots/../../x": {
+      "http": 404,
+      "body": "{\"detail\":\"Not Found\"}"
+    },
+    "does-not-exist.txt": {
+      "http": 404,
+      "body": "{\"error\":{\"message\":\"No such file for this task\",\"type\":\"not_found_error\",\"code\":\"not_found_error\",\"request_id\":\"f36e1292d106401bb20b72cb9a7bcb77\"}}"
+    }
+  }
+}

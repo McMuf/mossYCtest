@@ -1,0 +1,19 @@
+{
+  "key_reuse_same_body": {
+    "http1": 202,
+    "http2": 202,
+    "same_id": true,
+    "replayed_header": "true"
+  },
+  "key_reuse_other_body": {
+    "http": 422,
+    "code": "idempotency_key_reused",
+    "message": "This Idempotency-Key was sent with another body. Send a new key for a new task"
+  },
+  "task_cost": {
+    "model_usd": 0.007728,
+    "total_usd": 0.008061,
+    "browser_usd": 0.0003333333333333333,
+    "traffic_usd": null
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "rows": [
+    {
+      "case": "environment.type = desktop",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "environment must be {\"type\": \"browser\"}; v0 runs browser tasks only",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "missing goal",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "goal must be text of 1 to 20000 characters",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "goal 20,001 chars",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "goal must be text of 1 to 20000 characters",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "unknown top-level field",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "Unknown field colour",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "start_url file://",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "environment.start_url must be an http or https URL, or a host such as example.com",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "start_url javascript:",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "environment.start_url must be an http or https URL, or a host such as example.com",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "start_url ftp://",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "environment.start_url must be an http or https URL, or a host such as example.com",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "max_runtime_seconds 59",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "limits.max_runtime_seconds must be a number from 60 to 7200",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "max_runtime_seconds 7201",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "limits.max_runtime_seconds must be a number from 60 to 7200",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "max_cost_usd 0.001",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "limits.max_cost_usd must be a number from 0.01 to 50",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "max_cost_usd 51",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "limits.max_cost_usd must be a number from 0.01 to 50",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "output_schema type array",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "output_schema must describe one JSON object: its \"type\" must be \"object\". For a list, put it in a property, such as {\"type\": \"object\", \"properties\": {\"items\": {\"type\": \"array\"}}}",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "unknown model",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "model_not_found",
+      "message": "model must be a Moss tier or a Moss catalog model that tasks serve: moss-advanced, moss-balanced, moss-balanced-handoff, moss-fast, moss-fast-beta, anthropic/claude-fable-5.1, anthropic/claude-haiku-5.5, anthropic/claude-opus-5.5, anthropic/claude-sonnet-5.5, deepseek/deepseek-v4.1-flash, deepseek/deepseek-v4.1-flash-1017, google/gemini-3.5-flash-lite, google/gemini-3.8-flash, google/gemini-4-argon, minimax/minimax-m3.1-flash, moonshotai/kimi-k3, openai/gpt-6-astra, openai/gpt-6-luna, openai/gpt-6.1-sol, openai/gpt-6.1-terra, qwen/qwen3.8-flash, z-ai/glm-5.3, z-ai/glm-5.3-flash",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "effort = extreme",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "effort must be low, medium or high",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "body over 256 KiB (in metadata)",
+      "expected": 413,
+      "http": 413,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "The request body is larger than 262144 bytes",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "goal not a string",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "goal must be text of 1 to 20000 characters",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    },
+    {
+      "case": "limits as string",
+      "expected": 400,
+      "http": 400,
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "message": "limits takes max_runtime_seconds and max_cost_usd",
+      "has_request_id": true,
+      "verdict": "CONFIRMED",
+      "task_id": null
+    }
+  ]
+}
