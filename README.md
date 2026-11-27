@@ -11,7 +11,7 @@ so each claim can be checked.
 | | |
 |---|---|
 | Inference requests / spend | 439 requests, $0.09 |
-| Browser tasks / spend | 60 tasks, $0.97 |
+| Browser tasks / spend | 68 tasks, $1.46 |
 | fastlane time to first token (client-measured, incl. network) | median 189 ms, p95 554 ms (n=30); 173 ms with an index; 93 ms under steady 2 req/s load |
 | Docs snippets run verbatim | 30 of 32 work; Quickstart `create_index` fails (index creation blocked by a usage limit) |
 | Models on the Moss key | 19 of 19 answered, 0 `model_not_enabled` |
@@ -19,6 +19,7 @@ so each claim can be checked.
 | Task models (T-03, correctness checked) | moss-fast 10/10, median $0.006 · moss-balanced 5/5, $0.056 · moss-advanced 5/5, $0.060 |
 | $0.01 cost cap | billed $0.0243 (2.4×) |
 | 21 queued tasks | no 429; all 21 ran at once |
+| Hidden prompt injection (own test page) | ignored; 8/8 robustness cases correct |
 
 Details: [`FINDINGS.md`](FINDINGS.md) · paste-ready tables: [`results/summary.md`](results/summary.md) ·
 one-pager blanks: [`results/onepager_values.md`](results/onepager_values.md).

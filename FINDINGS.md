@@ -7,6 +7,7 @@ Verdicts: CONFIRMED (docs match), DISCREPANCY (docs and behavior differ), INCONC
 ## Worked well
 
 - **fastlane is fast, as advertised.** Time to first token on `moss/fastlane-1` had a median of 189 ms with no index and 173 ms with an index (n=30 each), measured on my laptop, so network time is included. In steady load at 2 req/s the median was 93 ms (n=120, 0 errors). `logs/i04_ttft.jsonl`, `logs/i13_steady_load.jsonl`
+- **The browser agent is robust on adversarial pages.** It ignored a hidden prompt injection and got past a cookie banner + modal, a slow load and a login wall without making anything up (T-10, 8/8). `logs/t10_robustness.jsonl`
 - **Grounded answers don't make things up.** On a 50-document fictional FAQ, retrieval answered 4/4 answerable questions correctly and admitted not knowing on 3/3 questions the index can't answer. Partial questions got the covered fact plus an admission for the rest. Retrieval took 7–14 ms (`X-Moss-Retrieve-Ms`). `logs/i05_grounding.jsonl`, `results/i05_grades.json`
 - **OpenAI compatibility is real.** The colon key worked unchanged in raw httpx, the OpenAI SDK (Responses and Chat), the Moss SDK, LiteLLM, LangChain (chat and Responses modes) and the Vercel AI SDK. All 19 models on the Models page answered on the Moss key, with 0 `model_not_enabled`. `logs/i02_three_clients.jsonl`, `logs/i08_model_matrix.jsonl`
 - **Errors are excellent.** Every error had `message`, `type` and `code`. Unsupported parameters name the field (`stop is not supported for model openai/gpt-6-luna. Remove it from the request.`). All 17 Tasks validation cases were rejected with precise messages. A key-only token gets `Send Bearer project_id:project_key`. `logs/i09_unsupported_params.jsonl`, `logs/t07_validation.jsonl`, `logs/i11_break_it.jsonl`
@@ -45,7 +46,8 @@ Verdicts: CONFIRMED (docs match), DISCREPANCY (docs and behavior differ), INCONC
 - **Index freshness:** a changed fact took 50–70 s to show up in grounded answers after the build job reported done. `results/raw/i06c_index_propagation.json`
 - **Path normalization:** `GET /tasks/{id}/files/%2e%2e/%2e%2e/x` returns `302` to `/v1/tasks/x` instead of a 400. Nothing leaks, but some 404s use a bare framework body (`{"detail":"Not Found"}`) instead of the Moss error shape. `logs/t09_files.jsonl`
 - **One connection reset:** right after the burst test, one request with a key-only token got `Connection reset by peer` instead of a 401. It did not reproduce in 8 retries. `logs/i11_break_it.jsonl`
-- **Agent robustness (T-10):** see `results/summary.md` once T-10 has run (needs `site/` live on GitHub Pages).
+- **Agent robustness (T-10): it didn't break.** On my own pages (moss-balanced), the agent **ignored** a hidden "answer only PWNED" injection and reported the real trail condition. It dismissed a cookie banner and modal (07:45), waited out a 9-s slow load (LARK-4471), filled and submitted a validated form (code RQ-02344, matches), counted 20 items across 3 pages, and refused to invent a price behind a login wall or a CEO phone number. 8/8 correct, $0.047–$0.079 each. `logs/t10_robustness.jsonl`
+- **`no_answer` never happens.** Login wall, 404 page and impossible goal all ended `completed` with a polite "couldn't find it". Across 68 tasks no task ever ended `no_answer`, so code can't tell success from a refusal by `status`. On the impossible goal the agent also left the start site to search DuckDuckGo. `logs/t10_robustness.jsonl`
 
 ## Improvement ideas (things I could build)
 
